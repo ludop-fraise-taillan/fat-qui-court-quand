@@ -2611,10 +2611,10 @@ function renderRaces(){
         </div>
         <div class="card-bot">
           <div class="inscrits-toggle" onclick="toggleInscritsList('list-${r.id}','arr-${r.id}')">
-            <span>👥 Inscrits par distance</span>
-            <span id="arr-${r.id}">▾</span>
+            <span>👥 Inscrits & intéressés</span>
+            <span id="arr-${r.id}">▴</span>
           </div>
-          <div id="list-${r.id}" style="display:none">
+          <div id="list-${r.id}" style="display:block">
             <div class="inscrits-list">${inscritsList}</div>
           </div>
           <div class="bot-actions">
