@@ -4058,7 +4058,7 @@ async function addRace(){
   // Proposer partage WhatsApp
   const dateFormatted=date_course?new Date(date_course).toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'}):'';
   const distsStr=formDistances.map(d=>d+' km').join(', ');
-  const msgWA=encodeURIComponent(`🏁 Nouvelle course sur la FAT App !\n*${nom}* — ${dateFormatted}\n📍 ${type} · ${distsStr}\n👉 https://app.club-fat.fr`);
+  const msgWA=encodeURIComponent(`🏁 Nouvelle course sur la FAT App !\n*${nom}* — ${dateFormatted}\n📍 ${type} · ${distsStr}\n👉 https://ludop-fraise-taillan.github.io/fat-qui-court-quand/`);
   showWAShare(msgWA,'Course ajoutée ✓');
 }
 
@@ -4069,7 +4069,7 @@ function shareRace(raceId){
   const dists=parseDists(r.distances||r.distance);
   const distsStr=dists.map(d=>d+' km').join(', ');
   const loc=r.ville?` · 📍 ${r.ville}`:'';
-  const msg=encodeURIComponent(`🏁 Course sur la FAT App !\n*${r.nom}* — ${dateFormatted}${loc}\n📍 ${r.type} · ${distsStr}\n👉 https://app.club-fat.fr`);
+  const msg=encodeURIComponent(`🏁 Course sur la FAT App !\n*${r.nom}* — ${dateFormatted}${loc}\n📍 ${r.type} · ${distsStr}\n👉 https://ludop-fraise-taillan.github.io/fat-qui-court-quand/`);
   showWAShare(msg,`Partager "${r.nom}"`);
 }
 
