@@ -1143,6 +1143,23 @@ input,select,textarea{font-size:16px!important}
 .qs-btn svg{flex-shrink:0}
 .rrow-name{white-space:normal!important;display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-overflow:clip!important}
 @media (max-width:380px){.qs-btn{font-size:12px;gap:3px}.qs-btn svg{width:16px;height:16px}}
+.rrow-open{display:flex;align-items:flex-start;gap:6px;margin-top:6px;font-size:13px;font-weight:600;color:var(--text2);line-height:1.35}
+.rrow-open svg{flex-shrink:0;margin-top:1px}
+.rrow-open.soon{color:#7A4A00}
+.rrow-open.open{color:#0B6140}
+.ag-box{background:var(--bg2);border:1px solid var(--border2);border-radius:14px;margin-bottom:12px;padding:0 12px}
+.ag-head{display:flex;width:100%;align-items:center;justify-content:space-between;gap:8px;min-height:48px;background:none;border:none;font-family:inherit;font-size:14px;font-weight:800;color:var(--text);cursor:pointer;padding:0;text-align:left}
+.ag-head em{font-style:normal;font-weight:700;font-size:12px;color:#7A4A00;background:#FCEBC8;border-radius:99px;padding:2px 8px;margin-left:6px}
+.ag-title{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--text3);margin:6px 0}
+.ag-row{display:flex;gap:12px;align-items:center;padding:8px 0;border-top:1px solid var(--border);cursor:pointer;min-height:52px}
+.ag-date{flex:0 0 48px;text-align:center;background:#FCEBC8;color:#7A4A00;border-radius:10px;padding:4px 0;line-height:1.1}
+.ag-date b{display:block;font-size:18px}.ag-date span{font-size:12px;font-weight:700}
+.ag-date.past{background:#DDF2E8;color:#0B6140}
+.ag-name{font-size:15px;font-weight:700;color:var(--text)}
+.ag-sub{font-size:13px;color:var(--text2)}
+.race-card.flash{box-shadow:0 0 0 3px #C8102E}
+.rrow-open .u{color:#B3261E;font-weight:800}
+.ag-head em{margin-left:auto;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -2413,6 +2430,35 @@ function ci(name){let h=0;for(let c of name)h=(h*31+c.charCodeAt(0))%COLORS.leng
 function initials(name){return name.split(' ').map(p=>p[0]).join('').toUpperCase().slice(0,2);}
 function dateStr(d){if(!d)return'—';const[y,m,day]=d.split('-');return`${day}/${m}/${y}`;}
 function daysUntil(d){if(!d)return null;return Math.ceil((new Date(d)-new Date())/86400000);}
+function _dd(d){if(!d)return null;const t=new Date(new Date().toDateString());return Math.round((new Date(d+'T00:00:00')-t)/86400000);}
+function _dshort(d){if(!d)return'';const M=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];const[y,m,j]=d.split('-');return parseInt(j,10)+' '+M[parseInt(m,10)-1];}
+function openLine(r){
+  const o=_dd(r.date_ouverture),l=_dd(r.date_limite);
+  if(o===null&&l===null)return'';
+  let a='',cls='';
+  if(o!==null&&o>0){a=`Ouvre le ${_dshort(r.date_ouverture)} · ${o===1?'demain':'dans '+o+' j'}`;cls='soon';}
+  else if(o!==null){a=o===0?'Ouvertes aujourd’hui':`Ouvertes depuis le ${_dshort(r.date_ouverture)}`;cls='open';}
+  let b='',urgent=false;
+  if(l!==null){ if(l<0)b='clôturées'; else if(l<=14){b=`clôture ${l===0?'aujourd’hui':l===1?'demain':'dans '+l+' j'}`;urgent=true;} else b=`clôture le ${_dshort(r.date_limite)}`; }
+  return `<div class="rrow-open ${cls}"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 7.5-2"/></svg><span>${a}${a&&b?' · ':''}${urgent?`<b class="u">${b}</b>`:b}</span></div>`;
+}
+let _openAgenda=false;
+function toggleAgenda(){_openAgenda=!_openAgenda;const i=document.getElementById('agenda-inner'),c=document.getElementById('agenda-chev');if(i)i.style.display=_openAgenda?'block':'none';if(c)c.style.transform='rotate('+(_openAgenda?180:0)+'deg)';}
+function agendaHtml(upcoming){
+  const items=upcoming.filter(r=>r.date_ouverture).map(r=>({r,o:_dd(r.date_ouverture)}));
+  const next=items.filter(x=>x.o>=0).sort((a,b)=>a.o-b.o);
+  const past=items.filter(x=>x.o<0&&x.o>=-30).sort((a,b)=>b.o-a.o);
+  if(!next.length&&!past.length)return'';
+  const row=(x,p)=>`<div class="ag-row" onclick="goToRace('${x.r.id}')"><div class="ag-date ${p?'past':''}"><b>${_dshort(x.r.date_ouverture).split(' ')[0]}</b><span>${_dshort(x.r.date_ouverture).split(' ')[1]}</span></div><div class="ag-main"><div class="ag-name">${x.r.nom}</div><div class="ag-sub">${p?'Ouvertes depuis '+(-x.o)+' j':x.o===0?'Ouvrent aujourd’hui':x.o===1?'Ouvrent demain':'Ouvrent dans '+x.o+' j'} · course le ${_dshort(x.r.date_course)}</div></div></div>`;
+  const nx=next.length;
+  return `<div class="ag-box"><button type="button" class="ag-head" aria-expanded="${_openAgenda}" onclick="toggleAgenda()"><span>Ouvertures d’inscriptions</span><em>${nx?nx+' à venir':'aucune à venir'}</em><span id="agenda-chev" style="transform:rotate(${_openAgenda?180:0}deg);transition:transform .2s">▾</span></button><div id="agenda-inner" style="display:${_openAgenda?'block':'none'}">${next.length?'<div class="ag-title">À venir</div>'+next.map(x=>row(x,false)).join(''):''}${past.length?'<div class="ag-title">Ouvertes ces 30 derniers jours</div>'+past.map(x=>row(x,true)).join(''):''}</div></div>`;
+}
+function goToRace(id){
+  const el=document.getElementById('rcard-normal-'+id)||document.getElementById('rcard-'+id);
+  if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'center'});
+  el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600);
+}
 function detectPlat(url){if(!url)return null;return PLATFORMS.find(p=>url.includes(p.domain))||null;}
 function avStyle(name,w=36,h=36,fs=13){const i=ci(name);return`background:${COLORS[i]};color:${TCOLORS[i]};width:${w}px;height:${h}px;font-size:${fs}px;`;}
 function currentMember(){return members.find(m=>m.id===currentUserId);}
@@ -2544,7 +2590,7 @@ function renderRaces(){
   const MOIS=['Janvier','Février','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre'];
   const MOIS_SHORT=['Jan','Fév','Mar','Avr','Mai','Jun','Jul','Aoû','Sep','Oct','Nov','Déc'];
   let currentMonth=null;
-  let html='';
+  let html=agendaHtml(upcoming);
   const monthsList=[];
   let inRecentSection=false;
   let recentSectionClosed=false;
@@ -2707,6 +2753,7 @@ function renderRaces(){
 
             </span>
           </div>
+          ${openLine(r)}
           <div class="rrow-line3">
             <span class="rrow-people-left">
               ${myDot}
