@@ -269,7 +269,7 @@
     /* Chrono & sold-out stamp */
     .chrono-badge{display:inline-flex;align-items:center;gap:3px;font-size:12px;font-weight:500;color:#185FA5;background:#E6F1FB;border:0.5px solid #B5D4F4;border-radius:99px;padding:2px 7px}
     .sold-out-stamp{position:absolute;top:0;left:0;right:0;bottom:0;pointer-events:none;z-index:4;overflow:hidden;border-radius:14px}
-    .sold-out-stamp::after{content:'COMPLET';position:absolute;bottom:78px;right:16px;transform:rotate(-8deg);font-size:18px;font-weight:900;letter-spacing:.1em;color:rgba(144,15,15,.3);border:2px solid rgba(144,15,15,.3);border-radius:6px;padding:2px 8px;white-space:nowrap;pointer-events:none}
+    .sold-out-stamp::after{content:'COMPLET';position:absolute;bottom:76px;right:14px;transform:rotate(-6deg);font-size:15px;font-weight:900;letter-spacing:.1em;color:rgba(144,15,15,.55);border:2px solid rgba(144,15,15,.45);border-radius:6px;padding:1px 7px;white-space:nowrap;pointer-events:none}
     .race-card.sold-out .card-head{opacity:.82}
     .race-card.sold-out .head-info{opacity:.75}
     /* Urgence : course dans moins de 7 jours */
@@ -1137,6 +1137,7 @@ input,select,textarea{font-size:16px!important}
 .rrow-loc-right{text-align:left!important;margin-left:0!important}
 .sc-step{display:flex;gap:12px;align-items:flex-start;padding:10px 0;font-size:15px;line-height:1.4}
 .sc-n{flex:0 0 28px;height:28px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
+.rrow-dists{font-size:14px!important;font-weight:700!important;color:var(--text)!important}
 </style>
 </head>
 <body>
@@ -2692,10 +2693,9 @@ function renderRaces(){
           <div class="rrow-line1">
             <span class="rrow-name">${r.nom}</span>
           </div>
-          ${isNew&&creatorName?`<div class="new-creator">${creatorName} · <span style="color:${typeColor};font-weight:700">${r.type}</span></div>`:`<div class="new-creator" style="font-style:normal"><span style="color:${typeColor};font-weight:700">${r.type}</span></div>`}
+          ${(()=>{const dt=dists.length>0?` · <span class="rrow-dists">${dists.join(' / ')} km</span>`:'';return isNew&&creatorName?`<div class="new-creator">${creatorName} · <span style="color:${typeColor};font-weight:700">${r.type}</span>${dt}</div>`:`<div class="new-creator" style="font-style:normal"><span style="color:${typeColor};font-weight:700">${r.type}</span>${dt}</div>`;})()}
           <div class="rrow-line2">
             <span class="rrow-meta-left">
-              ${dists.length>0?`<span class="rrow-dists">${dists.join(' / ')} km</span>`:''}
               ${urgencyPill?'<span class="hrow-sep" style="color:transparent">·</span>'+urgencyPill:''}
             </span>
             <span class="rrow-loc-right">${(r.ville||r.departement)?`📍 ${[r.ville,r.departement].filter(Boolean).join(' · ')}<br>`:''}
