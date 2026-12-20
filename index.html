@@ -1126,6 +1126,15 @@ input,select,textarea{font-size:16px!important}
 .rrow-people-left{display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center}
 .rrow-name{font-size:16px;font-weight:700}
 #modal-confirm-edit{z-index:400}
+.rrow-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:2px 12px 14px}
+.qs-btn{display:flex;align-items:center;justify-content:center;gap:4px;min-height:46px;padding:0 4px;min-width:0;border-radius:12px;border:1.5px solid var(--border2);background:var(--bg);color:var(--text);font-weight:600;font-size:13px;line-height:1;font-family:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;white-space:nowrap}
+.qs-btn:active{transform:scale(.97)}
+.qs-btn.on.qs-c{background:#0B6140;border-color:#0B6140;color:#fff}
+.qs-btn.on.qs-i{background:#7A4A00;border-color:#7A4A00;color:#fff}
+.qs-btn.on.qs-b{background:#5232B8;border-color:#5232B8;color:#fff}
+@media (prefers-color-scheme:dark){.qs-btn{background:var(--bg3)}.qs-btn.on.qs-c{background:#187A52;border-color:#187A52}.qs-btn.on.qs-i{background:#A8650A;border-color:#A8650A}.qs-btn.on.qs-b{background:#6A4BD6;border-color:#6A4BD6}}
+.rrow-line2{flex-direction:column;align-items:flex-start;gap:2px}
+.rrow-loc-right{text-align:left!important;margin-left:0!important}
 </style>
 </head>
 <body>
@@ -2554,6 +2563,8 @@ function renderRaces(){
     const isSoldOut=!!(r.sold_out===true||r.sold_out==='true'||r.sold_out===1||r.sold_out==='t');
     const myS=myPart?.statut;
     const myBenev0=myPart&&myPart.role_course==='benevole';
+    const myBenevAny=!!(myPart&&myPart.statut==='confirmed'&&(myPart.role_course==='benevole'||myPart.role_course==='les_deux'));
+    const myBenevOnly=!!(myPart&&myPart.role_course==='benevole');
     const dc=d; // alias pour la lisibilité
     const isPastRace=dc&&dc<today;
 
@@ -2674,7 +2685,7 @@ function renderRaces(){
               ${urgencyPill?'<span class="hrow-sep" style="color:transparent">·</span>'+urgencyPill:''}
             </span>
             <span class="rrow-loc-right">${(r.ville||r.departement)?`📍 ${[r.ville,r.departement].filter(Boolean).join(' · ')}<br>`:''}
-              <button class="rrow-join ${statusClass}" onclick="event.stopPropagation();openModal('${r.id}')">${statusBtnTxt}</button>
+
             </span>
           </div>
           <div class="rrow-line3">
@@ -2686,6 +2697,11 @@ function renderRaces(){
         </div>
         <span class="hrow-chev" id="chev-${cardId}">›</span>
       </div>
+          <div class="rrow-actions" onclick="event.stopPropagation()" role="group" aria-label="Ma participation">
+        <button type="button" class="qs-btn qs-c${(myConf&&!myBenevOnly)?' on':''}" aria-pressed="${(myConf&&!myBenevOnly)?'true':'false'}" onclick="event.stopPropagation();quickStatus('${r.id}','inscrit')"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Inscrit</button>
+            <button type="button" class="qs-btn qs-i${myInter?' on':''}" aria-pressed="${myInter?'true':'false'}" onclick="event.stopPropagation();quickStatus('${r.id}','interesse')"><svg viewBox="0 0 24 24" width="18" height="18" fill="${myInter?'currentColor':'none'}" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.8z"/></svg>Intéressé</button>
+            <button type="button" class="qs-btn qs-b${myBenevAny?' on':''}" aria-pressed="${myBenevAny?'true':'false'}" onclick="event.stopPropagation();quickStatus('${r.id}','benevole')"><svg viewBox="0 0 24 24" width="18" height="18" fill="${myBenevAny?'currentColor':'none'}" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Bénévole</button>
+          </div>
       ${isSoldOut?'<div class="sold-out-stamp"></div>':''}
       <div class="card-expand rrow-expand" id="${cardId}" style="display:none">
         <div class="card-mid">
@@ -4025,6 +4041,50 @@ function selectDist(d){
   });
 }
 
+async function quickStatus(raceId,kind){
+  if(!currentUserId){showToast('Choisis d’abord ton nom en haut');return;}
+  const race=races.find(x=>x.id===raceId);
+  const ex=participations.find(p=>p.membre_id===currentUserId&&p.course_id===raceId);
+  const conf=ex?.statut==='confirmed';
+  const role=ex?.role_course||'coureur';
+  const isI=conf&&(role==='coureur'||role==='les_deux');
+  const isB=conf&&(role==='benevole'||role==='les_deux');
+  const isN=ex?.statut==='interested';
+  let next=null; // null = retirer
+  if(kind==='interesse'){ next=isN?null:{statut:'interested'}; }
+  else if(kind==='inscrit'){
+    if(isI) next=isB?{statut:'confirmed',role_course:'benevole'}:null;
+    else next={statut:'confirmed',role_course:isB?'les_deux':'coureur'};
+  } else {
+    if(isB) next=isI?{statut:'confirmed',role_course:'coureur'}:null;
+    else next={statut:'confirmed',role_course:isI?'les_deux':'benevole'};
+  }
+  // plusieurs distances : demander laquelle avant d'enregistrer un coureur
+  if(next&&next.statut==='confirmed'&&(next.role_course==='coureur'||next.role_course==='les_deux')){
+    const dists=parseDists(race?.distances||race?.distance);
+    if(dists.length>1&&!ex?.distance){
+      _openParticipationModal(raceId);
+      modalStatus='confirmed';modalRole=next.role_course;paintStatusBtns();
+      document.getElementById('modal-role-section').style.display='block';
+      document.querySelectorAll('#role-btn-group button').forEach(b=>{b.className='role-choice-btn'+(b.dataset.role===modalRole?' sel':'');});
+      showToast('Choisis ta distance');return;
+    }
+  }
+  setSyncing('syncing');
+  let error=null;
+  if(!next){ if(ex){({error}=await db.from('participations').delete().eq('id',ex.id));} }
+  else{
+    const payload={...(ex?{id:ex.id}:{}),membre_id:currentUserId,course_id:raceId,...next};
+    if(ex?.distance&&next.statut==='confirmed')payload.distance=ex.distance;
+    else{const d=parseDists(race?.distances||race?.distance);if(d.length===1&&next.statut==='confirmed')payload.distance=d[0];}
+    ({error}=await db.from('participations').upsert(payload,{onConflict:'membre_id,course_id'}));
+  }
+  if(error){setSyncing('error');showToast('⚠️ Erreur');return;}
+  setSyncing('ok');
+  const who=(currentName()||'').split(' ')[0];
+  showToast(!next?'Participation retirée':(next.role_course==='benevole'||next.role_course==='les_deux')?'🙏 Merci pour ton aide, '+who+' !':'Enregistré pour '+who+' ✓');
+  await loadAll();
+}
 function paintStatusBtns(){
   const conf=modalStatus==='confirmed',ben=conf&&modalRole==='benevole';
   document.getElementById('btn-i').className='choice-btn'+(modalStatus==='interested'?' sel-i':'');
