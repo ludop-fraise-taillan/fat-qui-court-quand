@@ -269,7 +269,7 @@
     /* Chrono & sold-out stamp */
     .chrono-badge{display:inline-flex;align-items:center;gap:3px;font-size:12px;font-weight:500;color:#185FA5;background:#E6F1FB;border:0.5px solid #B5D4F4;border-radius:99px;padding:2px 7px}
     .sold-out-stamp{position:absolute;top:0;left:0;right:0;bottom:0;pointer-events:none;z-index:4;overflow:hidden;border-radius:14px}
-    .sold-out-stamp::after{content:'COMPLET';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(-18deg);font-size:28px;font-weight:900;letter-spacing:.12em;color:rgba(144,15,15,.18);white-space:nowrap;pointer-events:none}
+    .sold-out-stamp::after{content:'COMPLET';position:absolute;bottom:78px;right:16px;transform:rotate(-8deg);font-size:18px;font-weight:900;letter-spacing:.1em;color:rgba(144,15,15,.3);border:2px solid rgba(144,15,15,.3);border-radius:6px;padding:2px 8px;white-space:nowrap;pointer-events:none}
     .race-card.sold-out .card-head{opacity:.82}
     .race-card.sold-out .head-info{opacity:.75}
     /* Urgence : course dans moins de 7 jours */
@@ -1135,6 +1135,8 @@ input,select,textarea{font-size:16px!important}
 @media (prefers-color-scheme:dark){.qs-btn{background:var(--bg3)}.qs-btn.on.qs-c{background:#187A52;border-color:#187A52}.qs-btn.on.qs-i{background:#A8650A;border-color:#A8650A}.qs-btn.on.qs-b{background:#6A4BD6;border-color:#6A4BD6}}
 .rrow-line2{flex-direction:column;align-items:flex-start;gap:2px}
 .rrow-loc-right{text-align:left!important;margin-left:0!important}
+.sc-step{display:flex;gap:12px;align-items:flex-start;padding:10px 0;font-size:15px;line-height:1.4}
+.sc-n{flex:0 0 28px;height:28px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
 </style>
 </head>
 <body>
@@ -1927,7 +1929,7 @@ input,select,textarea{font-size:16px!important}
     <a class="hm-item" role="menuitem" href="https://www.facebook.com/p/La-Fraise-Athl%C3%A9tique-du-Taillan-100067896561321/?locale=fr_FR" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1877F2" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.03 1.79-4.7 4.53-4.7 1.31 0 2.69.24 2.69.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.62 23.09 24 18.1 24 12.07z"/></svg>Facebook du club</a>
     <a class="hm-item" role="menuitem" href="https://www.instagram.com/lafraiseathletiquedutaillan?bqrl=NDFvZWp3ZmIyOXNi" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C13584" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#C13584"/></svg>Instagram</a>
     <button type="button" id="help-btn" class="hm-item" role="menuitem" onclick="closeHdrMenu();openContextHelp()"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.6 2.6 0 1 1 3.6 2.4c-.7.4-1.1.9-1.1 1.6M12 17h.01"/></svg>Aide</button>
-    <button type="button" id="menu-install" class="hm-item" role="menuitem" onclick="installApp()"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19h14"/></svg>Installer l’application</button>
+    <button type="button" id="menu-install" class="hm-item" role="menuitem" onclick="openShortcutHelp()"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19h14"/></svg>Ajouter un raccourci</button>
     <button type="button" id="btn-new-member" class="hm-item" role="menuitem" onclick="closeHdrMenu();goToNewMember()" style="display:none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="8" r="3.5"/><path d="M3.5 20c0-3.6 2.9-6 6.5-6M18 14v6M15 17h6"/></svg>Ajouter un membre</button>
     <label class="hm-item hm-switch" role="menuitemcheckbox" id="decor-row"><span>Décors de saison</span><input type="checkbox" id="decor-toggle" onchange="setDecor(this.checked)"><span class="hm-track"><span class="hm-thumb"></span></span></label>
   </div>
@@ -2266,6 +2268,18 @@ input,select,textarea{font-size:16px!important}
   </div>
 </div>
 
+<div class="modal-overlay" id="modal-shortcut">
+  <div class="modal">
+    <div class="modal-handle"></div>
+    <div class="modal-title">Ajouter un raccourci</div>
+    <div class="modal-subtitle">Pour ouvrir la page des courses en un geste, sans rien installer.</div>
+    <div id="shortcut-body" style="margin:6px 0 14px"></div>
+    <div class="modal-actions">
+      <button class="btn btn-primary btn-sm" id="shortcut-now" style="display:none" onclick="addShortcutNow()">Ajouter maintenant</button>
+      <button class="btn btn-sm" onclick="closeModal('modal-shortcut')">Fermer</button>
+    </div>
+  </div>
+</div>
 <div class="modal-overlay" id="modal-confirm-edit" role="dialog" aria-modal="true" aria-labelledby="ce-title">
   <div class="modal">
     <div class="modal-handle"></div>
@@ -4615,12 +4629,23 @@ h2{font-size:12pt;font-weight:800;color:#1a1a18;margin:24px 0 12px;display:flex;
 let _deferredInstall=null;
 function dismissInstall(){const b=document.getElementById('install-banner');if(b)b.classList.remove('show');try{localStorage.setItem('cr_install_dismissed','1')}catch(e){}}
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();_deferredInstall=e;});
-window.addEventListener('appinstalled',()=>{_deferredInstall=null;const b=document.getElementById('menu-install');if(b)b.style.display='none';});
-async function installApp(){
+window.addEventListener('appinstalled',()=>{_deferredInstall=null;});
+function openShortcutHelp(){
   closeHdrMenu();
-  if(_deferredInstall){_deferredInstall.prompt();try{await _deferredInstall.userChoice}catch(e){}_deferredInstall=null;return;}
-  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
-  showToast(ios?'Sur iPhone : bouton Partager, puis « Sur l’écran d’accueil »':'Menu du navigateur (⋮), puis « Installer l’application »');
+  const ua=navigator.userAgent,ios=/iphone|ipad|ipod/i.test(ua),and=/android/i.test(ua);
+  const step=(n,t)=>`<div class="sc-step"><span class="sc-n">${n}</span><span>${t}</span></div>`;
+  let h='';
+  if(ios) h=step(1,'Ouvre cette page dans <b>Safari</b>.')+step(2,'Touche le bouton <b>Partager</b> (carré avec une flèche vers le haut).')+step(3,'Choisis <b>Sur l’écran d’accueil</b>, puis <b>Ajouter</b>.');
+  else if(and) h=step(1,'Dans Chrome, touche les <b>trois points ⋮</b> en haut à droite.')+step(2,'Choisis <b>Ajouter à l’écran d’accueil</b>.')+step(3,'Valide avec <b>Ajouter</b>. L’icône de la Fraise apparaît sur ton téléphone.');
+  else h=step(1,'Dans Chrome ou Edge, ouvre le menu <b>⋮</b> en haut à droite.')+step(2,'Choisis <b>Enregistrer et partager</b>, puis <b>Créer un raccourci…</b> (sur Edge : <b>Applications</b>, puis <b>Installer ce site</b>).')+step(3,'Coche <b>Ouvrir dans une fenêtre</b> si tu veux, puis valide : l’icône arrive sur ton bureau.');
+  document.getElementById('shortcut-body').innerHTML=h;
+  document.getElementById('shortcut-now').style.display=_deferredInstall?'inline-flex':'none';
+  document.getElementById('modal-shortcut').classList.add('open');
+}
+async function addShortcutNow(){
+  if(!_deferredInstall)return;
+  _deferredInstall.prompt();try{await _deferredInstall.userChoice}catch(e){}
+  _deferredInstall=null;closeModal('modal-shortcut');
 }
 function toggleHdrMenu(e){
   if(e)e.stopPropagation();
