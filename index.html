@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="La Fraise Athlétique">
@@ -77,10 +77,10 @@
     .header-title{font-size:17px;font-weight:600;color:var(--text);display:flex;align-items:center;gap:8px}
     .header-title-wrap{display:flex;flex-direction:row;align-items:center;gap:0}
     @media(max-width:400px){.hdr-link-label{display:none}}
-    .fb-link{display:inline-flex;align-items:center;gap:5px;font-size:10px;font-weight:600;color:#1877F2;text-decoration:none;background:rgba(24,119,242,0.1);border-radius:20px;padding:4px 8px 4px 6px;border:1px solid rgba(24,119,242,0.2);transition:background 0.15s;box-sizing:border-box}
+    .fb-link{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;color:#1877F2;text-decoration:none;background:rgba(24,119,242,0.1);border-radius:20px;padding:4px 8px 4px 6px;border:1px solid rgba(24,119,242,0.2);transition:background 0.15s;box-sizing:border-box}
     .fb-link:hover{background:rgba(24,119,242,0.18)}
     .fb-link svg{flex-shrink:0}
-    .trail-link{display:inline-flex;align-items:center;gap:5px;font-size:10px;font-weight:700;color:#1a1a18;text-decoration:none;background:#fff;border-radius:20px;padding:4px 8px;border:1px solid #c0231e;transition:background 0.15s;box-sizing:border-box}
+    .trail-link{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:#1a1a18;text-decoration:none;background:#fff;border-radius:20px;padding:4px 8px;border:1px solid #c0231e;transition:background 0.15s;box-sizing:border-box}
     .trail-link:hover{background:#f5f5f5}
     .user-chip{display:flex;align-items:center;gap:6px;background:var(--bg2);border:0.5px solid var(--border);border-radius:99px;padding:5px 10px 5px 6px;cursor:pointer;font-size:13px;color:var(--text);position:relative;user-select:none}
     .user-chip.open{background:var(--bg3);border-color:var(--border2)}
@@ -94,10 +94,10 @@
     .user-dropdown-item:hover{background:var(--bg2)}
     .user-dropdown-item.active{background:var(--bg2)}
     .user-dropdown-item-name{flex:1;font-size:13px;color:var(--text);font-weight:500}
-    .user-dropdown-item-role{font-size:11px;color:var(--text3)}
-    .user-dropdown-letter{font-size:10px;font-weight:600;letter-spacing:0.08em;color:var(--text3);padding:6px 12px 2px;text-transform:uppercase}
+    .user-dropdown-item-role{font-size:12px;color:var(--text3)}
+    .user-dropdown-letter{font-size:12px;font-weight:600;letter-spacing:0.08em;color:var(--text3);padding:6px 12px 2px;text-transform:uppercase}
     .user-dropdown-empty{font-size:13px;color:var(--text3);text-align:center;padding:20px 0}
-    .av-xs{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:600;flex-shrink:0}
+    .av-xs{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;flex-shrink:0}
     .content{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:0 16px 90px;scrollbar-width:thin;scrollbar-color:rgba(120,120,140,.45) transparent}
     .content::-webkit-scrollbar{width:8px}
     .content::-webkit-scrollbar-track{background:transparent}
@@ -119,8 +119,8 @@
     .month-sep:first-child{margin-top:4px}
     .month-sep-label{font-size:14px;font-weight:900;color:var(--text2);white-space:nowrap;text-transform:uppercase;letter-spacing:0.08em}
     .month-sep-line{flex:1;height:0.5px;background:var(--border)}
-    .month-sb-item .msb-month{font-size:10px;font-weight:700;display:block}
-    .month-sb-item .msb-year{font-size:8px;color:var(--text3);display:block;margin-top:1px;font-weight:500}
+    .month-sb-item .msb-month{font-size:12px;font-weight:700;display:block}
+    .month-sb-item .msb-year{font-size:12px;color:var(--text3);display:block;margin-top:1px;font-weight:500}
     .month-sb-item.active{background:#185FA5;color:#fff;border-color:#185FA5;box-shadow:0 2px 8px rgba(24,95,165,.3)}
     .month-sb-item.active .msb-year{color:rgba(255,255,255,.7)}
     .chip-dist:active{opacity:.7}
@@ -140,25 +140,25 @@
     .rrow-main:active{background:var(--bg3,rgba(0,0,0,.04))}
     .rrow-date{display:flex;flex-direction:column;align-items:center;min-width:38px;flex-shrink:0}
     .rrow-dd{font-size:22px;font-weight:800;color:var(--text);line-height:1}
-    .rrow-mmyy{font-size:10px;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:.03em;line-height:1.4;text-align:center;margin-top:2px}
+    .rrow-mmyy{font-size:12px;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:.03em;line-height:1.4;text-align:center;margin-top:2px}
     .rrow-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
     .rrow-line1{display:flex;align-items:baseline;justify-content:space-between;gap:6px}
     .rrow-name{font-size:13px;font-weight:700;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0}
-    .rrow-type{font-size:10px;font-weight:700;letter-spacing:.02em;white-space:nowrap;flex-shrink:0}
+    .rrow-type{font-size:12px;font-weight:700;letter-spacing:.02em;white-space:nowrap;flex-shrink:0}
     .rrow-line2{display:flex;align-items:flex-end;justify-content:space-between;gap:6px}
     .rrow-meta-left{display:flex;align-items:center;gap:4px;flex-wrap:wrap;flex:1;min-width:0}
-    .rrow-dists{font-size:10px;color:var(--text2);font-weight:500}
-    .rrow-loc-right{display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex-shrink:0;font-size:10px;color:var(--text3);text-align:right;line-height:1.3}
+    .rrow-dists{font-size:12px;color:var(--text2);font-weight:500}
+    .rrow-loc-right{display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex-shrink:0;font-size:12px;color:var(--text3);text-align:right;line-height:1.3}
     .rrow-line3{display:flex;align-items:center;gap:6px}
     .rrow-people-left{display:flex;align-items:center;gap:4px;flex-wrap:wrap;flex:1;min-width:0}
-    .rrow-conf{font-size:10px;color:#1a7a4a;font-weight:600}
-    .rrow-inter{font-size:10px;color:#8a6200;font-weight:500}
-    .rrow-benev{font-size:10px;color:#6d28d9;font-weight:500}
+    .rrow-conf{font-size:12px;color:#1a7a4a;font-weight:600}
+    .rrow-inter{font-size:12px;color:#8a6200;font-weight:500}
+    .rrow-benev{font-size:12px;color:#6d28d9;font-weight:500}
     .rrow-mydot{display:inline-block;width:7px;height:7px;border-radius:50%;flex-shrink:0}
     .rrow-mydot-c{background:#34C988}
     .rrow-mydot-i{background:#FAC775}
     .rrow-mydot-b{background:#A78BFA}
-    .rrow-join{font-size:11px;font-weight:700;padding:5px 11px;border-radius:99px;border:none;cursor:pointer;white-space:nowrap;font-family:inherit;letter-spacing:.01em;flex-shrink:0}
+    .rrow-join{font-size:12px;font-weight:700;padding:5px 11px;border-radius:99px;border:none;cursor:pointer;white-space:nowrap;font-family:inherit;letter-spacing:.01em;flex-shrink:0}
     .rrow-join.none{background:var(--green-bg,#E6F7F0);color:var(--green-text,#1a7a4a);border:1px solid var(--green-border,#9FE1CB)}
     .rrow-join.c{background:rgba(52,201,136,.15);color:#34C988;border:1px solid rgba(52,201,136,.35)}
     .rrow-join.i{background:rgba(250,199,117,.15);color:#c48a00;border:1px solid rgba(250,199,117,.4)}
@@ -181,29 +181,29 @@
     .race-card.route .date-col{background:#E8F0FD}
     .race-card.ultra .date-col{background:#FDF0E8}
     .race-card.sold-out .date-col{background:#FDECEC!important}
-    .dc-day{font-size:10px;font-weight:700;color:rgba(0,0,0,.40);text-transform:uppercase;letter-spacing:.07em}
+    .dc-day{font-size:12px;font-weight:700;color:rgba(0,0,0,.40);text-transform:uppercase;letter-spacing:.07em}
     .dc-dd{font-size:24px;font-weight:800;color:#111;line-height:1}
     .dc-mm{font-size:13px;font-weight:700;color:#333;text-transform:uppercase;letter-spacing:.04em}
-    .dc-yy{font-size:10px;color:rgba(0,0,0,.35);margin-top:2px}
+    .dc-yy{font-size:12px;color:rgba(0,0,0,.35);margin-top:2px}
     /* Séparateur vertical entre date et infos */
     .date-col-sep{width:1px;background:rgba(0,0,0,.07);flex-shrink:0}
     /* Infos header */
     .head-info{flex:1;padding:10px 10px 10px 12px;display:flex;flex-direction:column;justify-content:center;gap:5px}
     .head-top{display:flex;justify-content:space-between;align-items:flex-start;gap:6px}
     .race-name{font-size:15px;font-weight:800;color:var(--text,#111);line-height:1.2;flex:1;letter-spacing:-.01em}
-    .race-location{font-size:11px;color:var(--text3);display:flex;align-items:center;gap:3px;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .race-location{font-size:12px;color:var(--text3);display:flex;align-items:center;gap:3px;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     .head-right{display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex-shrink:0}
-    .race-type{font-size:10px;font-weight:700;padding:3px 9px;border-radius:99px;white-space:nowrap}
+    .race-type{font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;white-space:nowrap}
     .race-card.trail .race-type{background:#DCF2D5;color:#2A7A18}
     .race-card.route .race-type{background:#DDEAFC;color:#1546A0}
     .race-card.ultra .race-type{background:#FCE8DC;color:#B03A10}
     .race-card.sold-out .race-type{background:#FCDCDC;color:#900f0f}
-    .complet-badge{font-size:10px;font-weight:700;padding:3px 9px;border-radius:99px;background:#FCDCDC;color:#900f0f;white-space:nowrap}
-    .new-badge{display:inline-flex;align-items:center;gap:3px;font-size:11px;font-weight:800;padding:3px 10px;border-radius:99px;background:linear-gradient(135deg,#FFD700,#FFA500);color:#5A3200;white-space:nowrap;box-shadow:0 1px 4px rgba(200,120,0,.25);letter-spacing:.01em}
-    .new-creator{font-size:10px;color:var(--text3);font-style:italic;margin-top:2px}
+    .complet-badge{font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;background:#FCDCDC;color:#900f0f;white-space:nowrap}
+    .new-badge{display:inline-flex;align-items:center;gap:3px;font-size:12px;font-weight:800;padding:3px 10px;border-radius:99px;background:linear-gradient(135deg,#FFD700,#FFA500);color:#5A3200;white-space:nowrap;box-shadow:0 1px 4px rgba(200,120,0,.25);letter-spacing:.01em}
+    .new-creator{font-size:12px;color:var(--text3);font-style:italic;margin-top:2px}
     .head-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px}
     .head-dists{display:flex;gap:5px;flex-wrap:wrap}
-    .dist-tag{font-size:11px;font-weight:600;padding:3px 9px;border-radius:99px}
+    .dist-tag{font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px}
     .race-card.trail .dist-tag{background:#EAF5E4;color:#2A7A18;border:1px solid #C5E8B8}
     .race-card.route .dist-tag{background:#E4EEFB;color:#1546A0;border:1px solid #B8D2F5}
     .race-card.ultra .dist-tag{background:#FBF0E4;color:#B03A10;border:1px solid #F5CEB8}
@@ -221,10 +221,10 @@
     .status-bar-txt.none{color:rgba(255,255,255,.65);font-weight:500}
     .status-bar-right{display:flex;align-items:center;gap:8px}
     .sbc-avatars{display:flex;align-items:center}
-    .sbc-av{width:22px;height:22px;border-radius:50%;font-size:8px;font-weight:700;display:flex;align-items:center;justify-content:center;border:1.5px solid rgba(255,255,255,.35);margin-left:-6px;flex-shrink:0}
+    .sbc-av{width:22px;height:22px;border-radius:50%;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;border:1.5px solid rgba(255,255,255,.35);margin-left:-6px;flex-shrink:0}
     .sbc-av:first-child{margin-left:0}
-    .sbc-more{font-size:10px;font-weight:700;color:rgba(255,255,255,.7);margin-left:4px;white-space:nowrap}
-    .btn-join-bar{font-size:11px;font-weight:700;padding:5px 13px;border-radius:99px;border:none;cursor:pointer;white-space:nowrap;font-family:inherit;letter-spacing:.01em}
+    .sbc-more{font-size:12px;font-weight:700;color:rgba(255,255,255,.7);margin-left:4px;white-space:nowrap}
+    .btn-join-bar{font-size:12px;font-weight:700;padding:5px 13px;border-radius:99px;border:none;cursor:pointer;white-space:nowrap;font-family:inherit;letter-spacing:.01em}
     .btn-join-bar.none{background:rgba(255,255,255,.15);color:#fff}
     .btn-join-bar.none:hover{background:rgba(255,255,255,.25)}
     .btn-join-bar.c{background:rgba(255,255,255,.15);color:#6EF0B8}
@@ -239,41 +239,41 @@
     /* Zone médiane */
     .card-mid{padding:9px 14px;border-bottom:0.5px solid var(--border)}
     .mid-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
-    .mid-left{font-size:11px;color:var(--text2)}
+    .mid-left{font-size:12px;color:var(--text2)}
     .mid-left strong.urgent{color:var(--red-text);font-weight:600}
     .mid-left strong.normal{color:var(--text);font-weight:600}
-    .mid-right{font-size:11px;text-align:right}
+    .mid-right{font-size:12px;text-align:right}
     .mid-right.ok strong{color:#085041;font-weight:600}
     .mid-right.future strong{color:#185FA5;font-weight:600}
-    .mid-right.passed{color:var(--text3);font-size:10px}
+    .mid-right.passed{color:var(--text3);font-size:12px}
     /* Zone basse */
     .card-bot{padding:10px 14px 12px}
     .inscrits-toggle{display:flex;align-items:center;gap:5px;cursor:pointer;font-size:12px;font-weight:500;color:var(--text);margin-bottom:8px;user-select:none}
     .inscrits-list{background:var(--bg2);border-radius:10px;padding:8px 10px;margin-bottom:10px}
     .dist-group{margin-bottom:10px}
     .dist-group:last-child{margin-bottom:0}
-    .dist-group-label{font-size:10px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;margin-bottom:5px;padding-bottom:4px;border-bottom:0.5px solid var(--border)}
+    .dist-group-label{font-size:12px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;margin-bottom:5px;padding-bottom:4px;border-bottom:0.5px solid var(--border)}
     .runner-line{display:flex;align-items:center;gap:7px;padding:4px 0;border-bottom:0.5px solid var(--border)}
     .runner-line:last-child{border:none}
-    .rl-av{width:22px;height:22px;border-radius:50%;font-size:8px;font-weight:600;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+    .rl-av{width:22px;height:22px;border-radius:50%;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;flex-shrink:0}
     .rl-name{flex:1;font-size:12px;font-weight:500;color:var(--text)}
-    .rl-badge{font-size:9px;padding:2px 7px;border-radius:99px}
+    .rl-badge{font-size:12px;padding:2px 7px;border-radius:99px}
     .rl-c{background:var(--green-bg);color:var(--green-text);border:0.5px solid var(--green-border)}
     .rl-i{background:var(--amber-bg);color:var(--amber-text);border:0.5px solid var(--amber-border)}
     .bot-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:8px;border-top:0.5px solid var(--border)}
-    .btn-site{font-size:11px;padding:6px 12px;border-radius:var(--radius-md);border:0.5px solid var(--border);background:none;color:var(--text2);display:inline-flex;align-items:center;gap:4px;cursor:pointer;text-decoration:none}
+    .btn-site{font-size:12px;padding:6px 12px;border-radius:var(--radius-md);border:0.5px solid var(--border);background:none;color:var(--text2);display:inline-flex;align-items:center;gap:4px;cursor:pointer;text-decoration:none}
     .btn-join-card{font-size:12px;font-weight:600;padding:7px 18px;border-radius:var(--radius-md);cursor:pointer;white-space:nowrap;border:none}
     .btn-join-card.none{border:0.5px solid var(--border2);background:none;color:var(--text)}
     .btn-join-card.c{background:var(--green-bg);color:var(--green-text);border:0.5px solid var(--green-border)}
     .btn-join-card.i{background:var(--amber-bg);color:var(--amber-text);border:0.5px solid var(--amber-border)}
     /* Chrono & sold-out stamp */
-    .chrono-badge{display:inline-flex;align-items:center;gap:3px;font-size:10px;font-weight:500;color:#185FA5;background:#E6F1FB;border:0.5px solid #B5D4F4;border-radius:99px;padding:2px 7px}
+    .chrono-badge{display:inline-flex;align-items:center;gap:3px;font-size:12px;font-weight:500;color:#185FA5;background:#E6F1FB;border:0.5px solid #B5D4F4;border-radius:99px;padding:2px 7px}
     .sold-out-stamp{position:absolute;top:0;left:0;right:0;bottom:0;pointer-events:none;z-index:4;overflow:hidden;border-radius:14px}
     .sold-out-stamp::after{content:'COMPLET';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(-18deg);font-size:28px;font-weight:900;letter-spacing:.12em;color:rgba(144,15,15,.18);white-space:nowrap;pointer-events:none}
     .race-card.sold-out .card-head{opacity:.82}
     .race-card.sold-out .head-info{opacity:.75}
     /* Urgence : course dans moins de 7 jours */
-    .urgency-pill{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:700;padding:3px 9px;border-radius:99px;background:#FEF3C7;color:#92400E;border:1px solid #FCD34D;white-space:nowrap}
+    .urgency-pill{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;background:#FEF3C7;color:#92400E;border:1px solid #FCD34D;white-space:nowrap}
     .urgency-pill.today{background:#FEE2E2;color:#991B1B;border-color:#FCA5A5}
     /* ══════════════════════════════════════
        HALLOWEEN THEME — actif 25–31 oct
@@ -495,7 +495,7 @@
     .lightning-bolt svg{width:100%;height:100%}
 
     /* ── Bannière Halloween ── */
-    .halloween-banner{display:flex;align-items:center;justify-content:center;gap:6px;background:linear-gradient(90deg,#1E0A2E,#3B1206,#1E0A2E);color:#FF9D3A;font-size:11px;font-weight:700;padding:5px 12px;letter-spacing:.04em;border-bottom:1px solid #6B2D0F;flex-shrink:0}
+    .halloween-banner{display:flex;align-items:center;justify-content:center;gap:6px;background:linear-gradient(90deg,#1E0A2E,#3B1206,#1E0A2E);color:#FF9D3A;font-size:12px;font-weight:700;padding:5px 12px;letter-spacing:.04em;border-bottom:1px solid #6B2D0F;flex-shrink:0}
 
     /* ── Toggle son ── */
     .hw-sound-btn{
@@ -507,7 +507,7 @@
       display:none;
     }
     /* Piste 4 — mini-calendrier amélioré */
-    .month-sb-item{font-size:10px;font-weight:700;padding:6px 5px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg2);color:var(--text2);cursor:pointer;text-align:center;line-height:1.2;white-space:nowrap;min-width:40px;-webkit-tap-highlight-color:transparent;user-select:none;transition:all .15s}
+    .month-sb-item{font-size:12px;font-weight:700;padding:6px 5px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg2);color:var(--text2);cursor:pointer;text-align:center;line-height:1.2;white-space:nowrap;min-width:40px;-webkit-tap-highlight-color:transparent;user-select:none;transition:all .15s}
     /* Historique */
     /* History compact rows */
     .hrow{border-bottom:1px solid var(--border);background:var(--bg2)}
@@ -518,15 +518,15 @@
     .hrow-main:active{background:var(--bg3,rgba(0,0,0,.04))}
     .hrow-date{display:flex;flex-direction:column;align-items:center;min-width:38px}
     .hrow-dd{font-size:22px;font-weight:800;color:var(--text);line-height:1}
-    .hrow-mmyy{font-size:10px;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:.03em;line-height:1.4;margin-top:2px}
+    .hrow-mmyy{font-size:12px;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:.03em;line-height:1.4;margin-top:2px}
     .hrow-info{flex:1;min-width:0}
     .hrow-name{font-size:13px;font-weight:700;color:var(--text);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.2}
     .hrow-meta{display:flex;align-items:center;gap:4px;flex-wrap:wrap;margin-top:2px}
-    .hrow-type{font-size:10px;font-weight:700;letter-spacing:.02em}
-    .hrow-sep{font-size:10px;color:var(--text3)}
-    .hrow-dists{font-size:10px;color:var(--text2);font-weight:500}
-    .hrow-inscrits{font-size:10px;color:var(--text3)}
-    .hrow-mychrono{font-size:10px;color:#185FA5;font-weight:600}
+    .hrow-type{font-size:12px;font-weight:700;letter-spacing:.02em}
+    .hrow-sep{font-size:12px;color:var(--text3)}
+    .hrow-dists{font-size:12px;color:var(--text2);font-weight:500}
+    .hrow-inscrits{font-size:12px;color:var(--text3)}
+    .hrow-mychrono{font-size:12px;color:#185FA5;font-weight:600}
     .hrow-chev{font-size:16px;color:var(--text3);transition:transform .18s;flex-shrink:0;line-height:1}
     .hrow-expand{background:var(--bg);border-top:1px solid var(--border)}
     #history-list{background:var(--bg2);border-radius:12px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.07),0 0 0 1px rgba(0,0,0,.05)}
@@ -541,24 +541,24 @@
     .sb-val{font-size:14px;font-weight:800;color:#fff}
     .sb-val.green{color:#ADFFD6}
     .sb-val.blue{color:#B3D8FF}
-    .sb-my-chrono{font-size:11px;font-weight:700;color:#fff;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:3px 10px;white-space:nowrap}
-    .past-pill{font-size:9px;font-weight:600;padding:2px 8px;border-radius:99px;background:rgba(255,255,255,.2);color:#fff;white-space:nowrap}
+    .sb-my-chrono{font-size:12px;font-weight:700;color:#fff;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:3px 10px;white-space:nowrap}
+    .past-pill{font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;background:rgba(255,255,255,.2);color:#fff;white-space:nowrap}
     .chron-section{padding:10px 14px}
     .chron-dist-header{display:flex;align-items:center;gap:8px;margin-bottom:8px;margin-top:8px}
     .chron-dist-header:first-child{margin-top:0}
-    .chron-dist-badge{font-size:11px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--text);color:var(--bg)}
-    .chron-dist-count{font-size:10px;color:var(--text3)}
+    .chron-dist-badge{font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--text);color:var(--bg)}
+    .chron-dist-count{font-size:12px;color:var(--text3)}
     .chron-divider{flex:1;height:.5px;background:var(--border)}
     .chron-row{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:.5px solid var(--border)}
     .chron-row:last-child{border:none}
     .cr-rank{font-size:14px;min-width:24px;text-align:center;flex-shrink:0}
-    .cr-av{width:26px;height:26px;border-radius:50%;font-size:9px;font-weight:600;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+    .cr-av{width:26px;height:26px;border-radius:50%;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;flex-shrink:0}
     .cr-name{flex:1;font-size:12px;font-weight:500;color:var(--text)}
     .cr-time{font-size:12px;font-weight:700;color:#185FA5;background:#E6F1FB;border:.5px solid #B5D4F4;border-radius:99px;padding:3px 10px;white-space:nowrap}
-    .cr-no-time{font-size:11px;color:var(--text3);font-style:italic}
+    .cr-no-time{font-size:12px;color:var(--text3);font-style:italic}
     .hcard-actions{display:flex;align-items:center;justify-content:space-between;padding:10px 14px 12px;border-top:.5px solid var(--border)}
-    .btn-site{font-size:11px;padding:6px 12px;border-radius:var(--radius-md);border:.5px solid var(--border);background:none;color:var(--text2);display:inline-flex;align-items:center;gap:4px;text-decoration:none;cursor:pointer}
-    .btn-results{font-size:11px;padding:6px 14px;border-radius:var(--radius-md);background:var(--green-bg);color:var(--green-text);border:.5px solid var(--green-border);font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:4px}
+    .btn-site{font-size:12px;padding:6px 12px;border-radius:var(--radius-md);border:.5px solid var(--border);background:none;color:var(--text2);display:inline-flex;align-items:center;gap:4px;text-decoration:none;cursor:pointer}
+    .btn-results{font-size:12px;padding:6px 14px;border-radius:var(--radius-md);background:var(--green-bg);color:var(--green-text);border:.5px solid var(--green-border);font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:4px}
     /* Supprimés : past-card-inner, card-accent past, chronos-strip, ch-av, ch-val */
 
     /* Buttons */
@@ -567,7 +567,7 @@
     .btn-sm{font-size:12px;padding:5px 10px}
     .btn-primary{background:var(--text);color:var(--bg);border-color:transparent}
     .btn-link{font-size:12px;padding:5px 10px;border-radius:var(--radius-md);border:0.5px solid var(--border);cursor:pointer;background:none;color:var(--text2);display:inline-flex;align-items:center;gap:4px;text-decoration:none}
-    .platform-tag{display:inline-flex;align-items:center;gap:3px;font-size:10px;padding:2px 7px;border-radius:99px;border:0.5px solid var(--border);color:var(--text3);background:var(--bg2);margin-left:5px;vertical-align:middle}
+    .platform-tag{display:inline-flex;align-items:center;gap:3px;font-size:12px;padding:2px 7px;border-radius:99px;border:0.5px solid var(--border);color:var(--text3);background:var(--bg2);margin-left:5px;vertical-align:middle}
 
     /* Stats & members */
     .stats-grid{margin-bottom:12px}
@@ -575,9 +575,9 @@
     .stats-scroll::-webkit-scrollbar{display:none}
     .stat-b{flex-shrink:0;background:var(--bg);border-radius:10px;padding:10px 14px;text-align:center;border:0.5px solid var(--border);min-width:70px}
     .stat-b-val{font-size:20px;font-weight:700;line-height:1;color:var(--text)}
-    .stat-b-lbl{font-size:9px;color:var(--text3);margin-top:3px;white-space:nowrap}
+    .stat-b-lbl{font-size:12px;color:var(--text3);margin-top:3px;white-space:nowrap}
     .top3-card{background:var(--bg);border-radius:var(--radius-lg);padding:12px 14px;border:0.5px solid var(--border);margin-bottom:12px}
-    .top3-header{font-size:11px;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;margin-bottom:10px}
+    .top3-header{font-size:12px;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;margin-bottom:10px}
     .top3-rows{display:flex;flex-direction:column;gap:8px}
     .top3-row{display:flex;align-items:center;gap:10px}
     .top3-medal{font-size:15px;flex-shrink:0;width:20px;text-align:center}
@@ -586,7 +586,7 @@
     .top3-bar-bg{height:5px;background:var(--bg3);border-radius:99px;overflow:hidden}
     .top3-bar-fill{height:100%;border-radius:99px;transition:width .5s ease}
     .top3-count{font-size:12px;font-weight:600;min-width:28px;text-align:right}
-    .top3-sub{font-size:9px;color:var(--text3);text-align:right}
+    .top3-sub{font-size:12px;color:var(--text3);text-align:right}
     /* ── Événements Club ── */
     .evt-card{border-radius:12px;overflow:hidden;margin-bottom:8px;box-shadow:0 1px 6px rgba(0,0,0,.07),0 0 0 1px rgba(0,0,0,.05);background:#fff;border-top:3px solid #888}
     /* ── Scroll horizontal événements à venir ── */
@@ -609,64 +609,64 @@
     .evt-hcard-top.default{background:linear-gradient(135deg,#aaa,#666)}
     .evt-hcard-emoji{font-size:18px;line-height:1;position:absolute;top:7px;right:7px;opacity:.55;filter:drop-shadow(0 1px 2px rgba(0,0,0,.2))}
     .evt-hcard-date{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.3);line-height:1}
-    .evt-hcard-date-day{font-size:8px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;opacity:.85;display:block;margin-bottom:2px}
+    .evt-hcard-date-day{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;opacity:.85;display:block;margin-bottom:2px}
     .evt-hcard-date-main{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.01em;display:block;line-height:1}
     .evt-hcard-body{padding:5px 7px 7px}
-    .evt-hcard-title{font-size:10px;font-weight:800;color:var(--text);margin-bottom:2px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .evt-hcard-title{font-size:12px;font-weight:800;color:var(--text);margin-bottom:2px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     body.halloween-mode .evt-hcard-title{color:#F0E6FF}
     body.halloween-mode .evt-hcard-body{background:#1E0E30}
-    .evt-hcard-count{font-size:9px;color:var(--text2);font-weight:600;display:flex;align-items:center;gap:2px}
+    .evt-hcard-count{font-size:12px;color:var(--text2);font-weight:600;display:flex;align-items:center;gap:2px}
     body.halloween-mode .evt-hcard-count{color:rgba(220,200,255,.8)}
     .evt-hcard-dot{width:5px;height:5px;border-radius:50%;flex-shrink:0}
     /* Panneau détail */
     .evt-detail-panel{border-radius:12px;background:var(--bg);box-shadow:0 2px 12px rgba(0,0,0,.08),0 0 0 1px rgba(0,0,0,.05);overflow:hidden;margin-bottom:10px}
     .evt-detail-banner{height:4px}
     .evt-detail-body{padding:12px 14px}
-    .evt-detail-eyebrow{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;margin-bottom:3px}
+    .evt-detail-eyebrow{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;margin-bottom:3px}
     .evt-detail-title{font-size:15px;font-weight:800;color:var(--text);margin-bottom:7px;line-height:1.2}
     .evt-detail-meta{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px}
-    .evt-detail-chip{font-size:10px;color:var(--text2);font-weight:500;background:var(--bg2);border-radius:7px;padding:3px 7px}
+    .evt-detail-chip{font-size:12px;color:var(--text2);font-weight:500;background:var(--bg2);border-radius:7px;padding:3px 7px}
     .evt-detail-desc{font-size:12px;color:var(--text2);line-height:1.45;margin-bottom:10px}
     .evt-detail-stats{display:flex;gap:6px;margin-bottom:10px}
     .evt-detail-stat{flex:1;background:var(--bg2);border-radius:8px;padding:6px 8px;text-align:center}
     .evt-detail-stat-val{font-size:17px;font-weight:800;color:var(--text)}
-    .evt-detail-stat-lbl{font-size:9px;color:var(--text3);font-weight:600}
+    .evt-detail-stat-lbl{font-size:12px;color:var(--text3);font-weight:600}
     .evt-detail-join{width:100%;padding:10px;border-radius:10px;border:none;font-size:12px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:5px;color:#fff;margin-bottom:0}
     .evt-detail-join.joined{background:var(--bg2)!important;color:var(--text2);border:1.5px solid var(--border2)}
     /* Vue condensée pour événements passés */
     .evt-row{display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:10px;background:var(--bg2);margin-bottom:5px;cursor:pointer;border:1px solid var(--border);opacity:.7}
     .evt-row:hover{opacity:1;background:var(--bg3)}
-    .evt-row-date{font-size:10px;font-weight:700;color:var(--text3);min-width:38px;text-align:center;line-height:1.2}
+    .evt-row-date{font-size:12px;font-weight:700;color:var(--text3);min-width:38px;text-align:center;line-height:1.2}
     .evt-row-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
     .evt-row-title{font-size:13px;font-weight:600;color:var(--text);flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-    .evt-row-count{font-size:11px;color:var(--text3);flex-shrink:0}
+    .evt-row-count{font-size:12px;color:var(--text3);flex-shrink:0}
     .evt-past-section{margin-bottom:8px}
-    .evt-past-toggle{font-size:11px;font-weight:600;color:var(--text3);background:none;border:none;cursor:pointer;padding:4px 0;display:flex;align-items:center;gap:4px}
+    .evt-past-toggle{font-size:12px;font-weight:600;color:var(--text3);background:none;border:none;cursor:pointer;padding:4px 0;display:flex;align-items:center;gap:4px}
     .evt-card.repas{border-top-color:#E85D04}
     .evt-card.ag{border-top-color:#3A7BD5}
     .evt-card.benevole{border-top-color:#1A9E75}
     .evt-card.sortie{border-top-color:#7C3AED}
     .evt-head{padding:9px 12px 7px;cursor:pointer}
-    .evt-type-pill{display:inline-flex;align-items:center;gap:3px;font-size:9px;font-weight:700;padding:1px 7px;border-radius:99px;margin-bottom:4px;text-transform:uppercase;letter-spacing:.05em}
+    .evt-type-pill{display:inline-flex;align-items:center;gap:3px;font-size:12px;font-weight:700;padding:1px 7px;border-radius:99px;margin-bottom:4px;text-transform:uppercase;letter-spacing:.05em}
     .evt-type-pill.repas{background:#FEE8D6;color:#B84000}
     .evt-type-pill.ag{background:#DDEAFF;color:#1A4FA0}
     .evt-type-pill.benevole{background:#D4F5E9;color:#0A6040}
     .evt-type-pill.sortie{background:#EDE9FE;color:#5B21B6}
     .evt-title{font-size:14px;font-weight:800;color:var(--text);margin-bottom:2px}
     .evt-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}
-    .evt-meta-item{font-size:11px;color:var(--text2);display:flex;align-items:center;gap:3px}
+    .evt-meta-item{font-size:12px;color:var(--text2);display:flex;align-items:center;gap:3px}
     .evt-desc{font-size:12px;color:var(--text2);line-height:1.4;margin-bottom:6px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
     .evt-status-bar{padding:6px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px;background:#555}
     .evt-card.repas .evt-status-bar{background:#A03800}
     .evt-card.ag .evt-status-bar{background:#1A4FA0}
     .evt-card.benevole .evt-status-bar{background:#1A7A50}
     .evt-card.sortie .evt-status-bar{background:#5B21B6}
-    .evt-stat{font-size:11px;color:rgba(255,255,255,.85);font-weight:600;display:flex;align-items:center;gap:3px}
+    .evt-stat{font-size:12px;color:rgba(255,255,255,.85);font-weight:600;display:flex;align-items:center;gap:3px}
     .evt-stat-val{font-size:13px;font-weight:800;color:#fff}
     .evt-body{padding:0 14px 14px;border-top:.5px solid var(--border);display:none}
     .evt-body.open{display:block}
     .evt-participants{margin-top:12px}
-    .evt-part-title{font-size:11px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px}
+    .evt-part-title{font-size:12px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px}
     .evt-part-list{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
     .evt-part-chip{display:flex;align-items:center;gap:6px;background:var(--bg2);border-radius:99px;padding:4px 10px 4px 4px;font-size:12px;color:var(--text)}
     body.halloween-mode .evt-part-title{color:rgba(200,170,255,.7)}
@@ -677,12 +677,12 @@
     body.halloween-mode .evt-join-btn{background:#4A1A70;color:#F0E6FF;border:1.5px solid rgba(180,120,255,.4)}
     body.halloween-mode .evt-join-btn.joined{background:rgba(52,201,136,.2);color:#5EFFC5;border:1.5px solid rgba(52,201,136,.4)}
     .evt-comment-box{margin-top:12px;border-top:.5px solid var(--border);padding-top:12px}
-    .evt-comment-title{font-size:11px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px}
+    .evt-comment-title{font-size:12px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px}
     .evt-comment-item{display:flex;gap:8px;padding:6px 0;border-bottom:.5px solid var(--border)}
     .evt-comment-item:last-child{border:none}
     .evt-comment-text{font-size:13px;color:var(--text);flex:1}
-    .evt-comment-author{font-size:11px;color:var(--text3);font-weight:600}
-    .evt-comment-date{font-size:10px;color:var(--text3)}
+    .evt-comment-author{font-size:12px;color:var(--text3);font-weight:600}
+    .evt-comment-date{font-size:12px;color:var(--text3)}
     .evt-comment-input-row{display:flex;gap:8px;margin-top:8px}
     .evt-comment-input{flex:1;border:1.5px solid var(--border2);border-radius:10px;padding:9px 12px;font-size:13px;color:var(--text);background:var(--bg2);outline:none;font-family:inherit}
     .evt-comment-input:focus{border-color:var(--text);background:#fff}
@@ -699,9 +699,9 @@
     .partner-bar-chip:active{opacity:.7}
     .partner-bar-logo{width:24px;height:24px;border-radius:5px;object-fit:contain;background:#fff;border:0.5px solid var(--border);flex-shrink:0}
     .partner-bar-placeholder{width:24px;height:24px;border-radius:5px;background:var(--bg);border:0.5px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:7px;font-weight:700;color:var(--text3);flex-shrink:0}
-    .partner-bar-label{font-size:9px;padding:0 14px;white-space:nowrap;border-right:0.5px solid var(--border);height:38px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;background:var(--bg2);flex-shrink:0}
-    .partner-bar-label strong{font-weight:800;color:var(--text);font-size:9px;text-transform:uppercase;letter-spacing:.06em;line-height:1.2}
-    .partner-bar-label span{font-weight:500;color:var(--text3);font-size:9px;line-height:1.2}
+    .partner-bar-label{font-size:12px;padding:0 14px;white-space:nowrap;border-right:0.5px solid var(--border);height:38px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;background:var(--bg2);flex-shrink:0}
+    .partner-bar-label strong{font-weight:800;color:var(--text);font-size:12px;text-transform:uppercase;letter-spacing:.06em;line-height:1.2}
+    .partner-bar-label span{font-weight:500;color:var(--text3);font-size:12px;line-height:1.2}
     .partner-bar-name{font-size:12px;font-weight:600;color:var(--text2);white-space:nowrap}
     /* Membres cards B */
     .member-card{background:var(--bg);border-radius:14px;margin-bottom:8px;overflow:hidden;border:0.5px solid var(--border);cursor:pointer}
@@ -711,11 +711,11 @@
     .mcb-av{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;flex-shrink:0}
     .mcb-info{flex:1;min-width:0}
     .mcb-name{font-size:14px;font-weight:700;color:var(--text);display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-    .mcb-me{font-size:9px;background:#185FA5;color:#fff;border-radius:99px;padding:2px 7px;font-weight:600}
-    .mcb-role{font-size:11px;color:var(--text3);margin-top:2px}
+    .mcb-me{font-size:12px;background:#185FA5;color:#fff;border-radius:99px;padding:2px 7px;font-weight:600}
+    .mcb-role{font-size:12px;color:var(--text3);margin-top:2px}
     .mcb-right{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
     .mcb-badges{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
-    .mcb-badge{font-size:10px;font-weight:600;padding:3px 8px;border-radius:99px}
+    .mcb-badge{font-size:12px;font-weight:600;padding:3px 8px;border-radius:99px}
     .mcb-c{background:var(--green-bg);color:var(--green-text);border:0.5px solid var(--green-border)}
     .mcb-i{background:var(--amber-bg);color:var(--amber-text);border:0.5px solid var(--amber-border)}
     .mcb-t{background:#E6F1FB;color:#185FA5;border:0.5px solid #B5D4F4}
@@ -726,10 +726,10 @@
     .runner-drawer{display:none}
     .runner-drawer.open{display:block;margin:0 8px 8px;border-radius:var(--radius-lg);overflow:hidden;border:0.5px solid var(--border);background:var(--bg2)}
     .drawer-header{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:0.5px solid var(--border);background:var(--bg3)}
-    .drawer-close{font-size:11px;color:var(--text3);padding:3px 8px;border-radius:99px;border:0.5px solid var(--border);background:none;cursor:pointer;margin-left:auto}
+    .drawer-close{font-size:12px;color:var(--text3);padding:3px 8px;border-radius:99px;border:0.5px solid var(--border);background:none;cursor:pointer;margin-left:auto}
     .drawer-body{padding:8px 12px 10px}
     .drawer-section-sep{display:flex;align-items:center;gap:8px;margin:8px 0 5px}
-    .drawer-section-label{font-size:10px;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;white-space:nowrap}
+    .drawer-section-label{font-size:12px;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;white-space:nowrap}
     .drawer-section-line{flex:1;height:0.5px;background:var(--border2)}
     .course-item{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:8px;margin-bottom:3px;cursor:pointer}
     .course-item:active{opacity:.7}
@@ -737,22 +737,22 @@
     .course-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
     .course-item-name{flex:1;min-width:0;font-size:12px;font-weight:500;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     .course-item-name.past{font-style:italic;color:var(--text2)}
-    .course-item-meta{font-size:10px;color:var(--text3)}
-    .course-item-badge{font-size:10px;padding:2px 8px;border-radius:99px;font-weight:500;white-space:nowrap;flex-shrink:0}
+    .course-item-meta{font-size:12px;color:var(--text3)}
+    .course-item-badge{font-size:12px;padding:2px 8px;border-radius:99px;font-weight:500;white-space:nowrap;flex-shrink:0}
     .course-item-badge.c{background:var(--green-bg);color:var(--green-text);border:0.5px solid var(--green-border)}
     .course-item-badge.i{background:var(--amber-bg);color:var(--amber-text);border:0.5px solid var(--amber-border)}
     .course-item-badge.past{background:var(--bg3);color:var(--text3);border:0.5px solid var(--border);font-style:italic}
     .course-item-arrow{font-size:13px;color:var(--text3);flex-shrink:0}
-    .drawer-empty{font-size:11px;color:var(--text3);font-style:italic;padding:3px 8px 5px}
-    .delete-btn{background:none;border:0.5px solid #F7C1C1;border-radius:var(--radius-md);color:#A32D2D;font-size:11px;padding:4px 8px;cursor:pointer;display:inline-flex;align-items:center;gap:3px}
+    .drawer-empty{font-size:12px;color:var(--text3);font-style:italic;padding:3px 8px 5px}
+    .delete-btn{background:none;border:0.5px solid #F7C1C1;border-radius:var(--radius-md);color:#A32D2D;font-size:12px;padding:4px 8px;cursor:pointer;display:inline-flex;align-items:center;gap:3px}
     .av-md{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:500;flex-shrink:0}
     .runner-row{display:flex;align-items:center;padding:12px 0;border-bottom:0.5px solid var(--border);gap:10px}
     .alpha-sep-s3{margin:14px 0 6px;padding-bottom:5px;border-bottom:2px solid var(--text);display:flex;align-items:baseline;gap:8px}
     .alpha-sep-letter{font-size:22px;font-weight:800;color:var(--text);line-height:1}
-    .alpha-sep-count{font-size:11px;color:var(--text3)}
-    .alpha-sb-letter{font-size:9px;font-weight:700;color:var(--text3);cursor:pointer;line-height:1.7;width:20px;text-align:center;-webkit-tap-highlight-color:transparent;user-select:none}
+    .alpha-sep-count{font-size:12px;color:var(--text3)}
+    .alpha-sb-letter{font-size:12px;font-weight:700;color:var(--text3);cursor:pointer;line-height:1.7;width:20px;text-align:center;-webkit-tap-highlight-color:transparent;user-select:none}
     .alpha-sb-letter.has{color:var(--text);font-weight:800}
-    .alpha-sb-letter.active{color:#185FA5;font-size:10px;font-weight:900}
+    .alpha-sb-letter.active{color:#185FA5;font-size:12px;font-weight:900}
 
     /* Forms */
     .form-section{background:var(--bg2);border-radius:var(--radius-lg);padding:16px;margin-bottom:16px;border:0.5px solid var(--border)}
@@ -775,7 +775,7 @@
     /* Corps du bloc en colonne unique */
     .fv4-block-body{padding:12px 16px 16px;display:flex;flex-direction:column;gap:14px}
     /* Nom de course */
-    .fv4-name-lbl{font-size:11px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;margin-bottom:6px}
+    .fv4-name-lbl{font-size:12px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;margin-bottom:6px}
     .fv4-name-input{width:100%;font-size:17px;font-weight:700;border:2px dashed #B0CFF5;border-radius:12px;background:#F0F6FF;color:var(--text);outline:none;padding:14px 14px;box-sizing:border-box;transition:border-color .15s,background .15s}
     .fv4-name-input::placeholder{color:#7AABDE;font-weight:500;font-size:15px}
     .fv4-name-input:focus{border-color:#1A5FBF;border-style:solid;background:#fff}
@@ -805,16 +805,16 @@
     .fv4-link-input:focus{border-color:#1A5FBF;background:#E0ECFF;color:var(--text)}
     .fv4-link-input.results{border-color:#B0CFF5;background:#EFF6FF;color:#1A5FBF}
     .fv4-link-input.results:focus{border-color:#1A5FBF;background:#E0ECFF;color:var(--text)}
-    .fv4-sect-label{font-size:11px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;margin-bottom:6px;display:block}
+    .fv4-sect-label{font-size:12px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;margin-bottom:6px;display:block}
     /* Séparateur entre Inscription et Résultats */
     .fv4-links-sep{height:0.5px;background:var(--border);margin:2px 0}
     .fv4-shortcuts{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}
-    .fv4-pbtn{font-size:10px;padding:3px 8px;border-radius:99px;border:0.5px solid var(--border);background:var(--bg);color:var(--text2);cursor:pointer}
-    .fv4-hint{font-size:10px;color:var(--text3);margin-top:4px}
+    .fv4-pbtn{font-size:12px;padding:3px 8px;border-radius:99px;border:0.5px solid var(--border);background:var(--bg);color:var(--text2);cursor:pointer}
+    .fv4-hint{font-size:12px;color:var(--text3);margin-top:4px}
     .fv4-submit{width:100%;font-size:14px;font-weight:700;padding:14px;border-radius:13px;background:var(--text);color:var(--bg);border:none;cursor:pointer}
     .form-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
     .platform-shortcuts{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
-    .platform-btn{font-size:11px;padding:5px 10px;border-radius:99px;border:0.5px solid var(--border);cursor:pointer;background:var(--bg2);color:var(--text2);display:inline-flex;align-items:center;gap:4px}
+    .platform-btn{font-size:12px;padding:5px 10px;border-radius:99px;border:0.5px solid var(--border);cursor:pointer;background:var(--bg2);color:var(--text2);display:inline-flex;align-items:center;gap:4px}
 
     /* Distance tags input */
     .dist-input-wrap{display:flex;gap:6px;align-items:center}
@@ -825,7 +825,7 @@
     .dist-tag-edit button:hover{color:var(--red-text)}
 
     .tab-sub{display:flex;gap:6px;margin-bottom:16px}
-    .tab-sub-btn{font-size:11px;font-weight:600;padding:5px 11px;border-radius:99px;border:1.5px solid var(--border2);cursor:pointer;background:var(--bg2);color:var(--text2);display:inline-flex;align-items:center;gap:4px;transition:all .15s;white-space:nowrap}
+    .tab-sub-btn{font-size:12px;font-weight:600;padding:5px 11px;border-radius:99px;border:1.5px solid var(--border2);cursor:pointer;background:var(--bg2);color:var(--text2);display:inline-flex;align-items:center;gap:4px;transition:all .15s;white-space:nowrap}
     .tab-sub-btn.active{background:var(--text);color:var(--bg);border-color:transparent}
     /* Pills colorées Événements */
     .evt-pill-all.active{background:var(--text);color:var(--bg);border-color:transparent}
@@ -839,29 +839,29 @@
     .evt-pill-sortie.active{background:#7C3AED;color:#fff;border-color:#7C3AED}
     .member-preview-box{display:none}
     /* Alerte doublon */
-    .dupli-alert{display:none;align-items:center;gap:6px;background:#FFF3CD;border:1.5px solid #F5C842;border-radius:9px;padding:7px 10px;margin-top:6px;font-size:11px;color:#7A5800;font-weight:500}
+    .dupli-alert{display:none;align-items:center;gap:6px;background:#FFF3CD;border:1.5px solid #F5C842;border-radius:9px;padding:7px 10px;margin-top:6px;font-size:12px;color:#7A5800;font-weight:500}
     .dupli-alert.show{display:flex}
     /* Bandeau alphabet */
     .alpha-bar{display:flex;flex-wrap:wrap;gap:3px;padding:8px 0 6px;margin-bottom:4px}
-    .alpha-btn{width:26px;height:26px;border-radius:6px;border:none;background:var(--bg2);color:var(--text2);font-size:11px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;-webkit-tap-highlight-color:transparent}
+    .alpha-btn{width:26px;height:26px;border-radius:6px;border:none;background:var(--bg2);color:var(--text2);font-size:12px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;-webkit-tap-highlight-color:transparent}
     .alpha-btn.has{background:#E8F0FD;color:#1546A0}
     .alpha-btn:active{opacity:.6}
     /* Groupe lettre dans la liste */
-    .alpha-group-label{font-size:11px;font-weight:800;color:var(--text3);text-transform:uppercase;letter-spacing:.08em;padding:10px 0 4px;border-bottom:1px solid var(--border);margin-bottom:4px}
+    .alpha-group-label{font-size:12px;font-weight:800;color:var(--text3);text-transform:uppercase;letter-spacing:.08em;padding:10px 0 4px;border-bottom:1px solid var(--border);margin-bottom:4px}
     /* Design B — formulaire membre */
     .fb-card{border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.1);margin-bottom:10px;background:var(--bg)}
     .fb-top{padding:8px 12px;display:flex;flex-direction:row;align-items:center;gap:10px;transition:background .3s;background:linear-gradient(135deg,#185FA5,#0d2a4a)}
     .fb-avatar-wrap{width:36px;height:36px;flex-shrink:0;border-radius:50%;background:rgba(255,255,255,.2);border:2px solid rgba(255,255,255,.4);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#fff;transition:all .2s}
     .fb-name-preview{font-size:13px;font-weight:700;color:#fff}
-    .fb-role-preview{font-size:10px;color:rgba(255,255,255,.6)}
+    .fb-role-preview{font-size:12px;color:rgba(255,255,255,.6)}
     .fb-body{padding:10px 12px;background:var(--bg)}
     .fb-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
-    .fb-field label{font-size:10px;font-weight:600;color:var(--text2);margin-bottom:3px;display:block}
+    .fb-field label{font-size:12px;font-weight:600;color:var(--text2);margin-bottom:3px;display:block}
     .fb-field input{width:100%;font-size:14px;padding:7px 10px;border-radius:9px;border:1.5px solid #B0CFF5;background:#EFF6FF;color:#1A5FBF;outline:none}
     .fb-field input:focus{border-color:#1A5FBF;background:#E0ECFF;color:var(--text)}
     .fb-field input::placeholder{color:#7BAEE0}
     .fb-role-row{display:flex;gap:5px;margin-bottom:8px;flex-wrap:wrap}
-    .fb-role-btn{flex:1;min-width:54px;padding:6px 3px;border-radius:8px;border:1.5px solid var(--border);background:var(--bg2);color:var(--text2);font-size:10px;font-weight:600;cursor:pointer;text-align:center}
+    .fb-role-btn{flex:1;min-width:54px;padding:6px 3px;border-radius:8px;border:1.5px solid var(--border);background:var(--bg2);color:var(--text2);font-size:12px;font-weight:600;cursor:pointer;text-align:center}
     .fb-role-btn.sel{border-color:#185FA5;background:#E6F1FB;color:#185FA5}
     .fb-submit{width:100%;font-size:13px;font-weight:700;padding:10px;border-radius:10px;background:var(--text);color:var(--bg);border:none;cursor:pointer}
     .install-banner{display:none;background:var(--bg2);border:0.5px solid var(--border);border-radius:var(--radius-md);padding:12px 14px;margin-bottom:14px;font-size:13px;color:var(--text2);align-items:center;gap:10px}
@@ -895,16 +895,16 @@
     .edit-type-btn.sel{border-color:#185FA5;background:#E6F1FB;color:#185FA5}
     .edit-dist-tag{display:inline-flex;align-items:center;gap:5px;background:var(--bg3);border:1px solid var(--border2);border-radius:99px;padding:3px 10px;font-size:12px;font-weight:600;color:var(--text)}
     .edit-dist-tag button{background:none;border:none;cursor:pointer;color:var(--text3);font-size:13px;padding:0;line-height:1}
-    .rl-badge-benevole{font-size:9px;font-weight:700;padding:2px 6px;border-radius:99px;background:#F4C0D1;color:#72243E}
-    .rl-badge-les_deux{font-size:9px;font-weight:700;padding:2px 6px;border-radius:99px;background:#C0DD97;color:#27500A}
+    .rl-badge-benevole{font-size:12px;font-weight:700;padding:2px 6px;border-radius:99px;background:#F4C0D1;color:#72243E}
+    .rl-badge-les_deux{font-size:12px;font-weight:700;padding:2px 6px;border-radius:99px;background:#C0DD97;color:#27500A}
 
     /* Participants modal */
-    .part-section-title{font-size:11px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--text3);padding:14px 0 8px}
+    .part-section-title{font-size:12px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--text3);padding:14px 0 8px}
     .part-row{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:0.5px solid var(--border)}
     .part-row:last-child{border-bottom:none}
     .part-row-name{flex:1;font-size:14px;color:var(--text)}
-    .part-row-sub{font-size:11px;color:var(--text3);margin-top:2px}
-    .status-pill{font-size:11px;padding:3px 10px;border-radius:99px;font-weight:500;white-space:nowrap}
+    .part-row-sub{font-size:12px;color:var(--text3);margin-top:2px}
+    .status-pill{font-size:12px;padding:3px 10px;border-radius:99px;font-weight:500;white-space:nowrap}
     .status-pill-c{background:var(--green-bg);color:var(--green-text);border:0.5px solid var(--green-border)}
     .status-pill-i{background:var(--amber-bg);color:var(--amber-text);border:0.5px solid var(--amber-border)}
     .part-empty{text-align:center;padding:24px 0;font-size:13px;color:var(--text3)}
@@ -955,7 +955,7 @@
     .movember-moustache.m3{top:62%;width:44px;opacity:.6;animation:moustache-fly 28s linear infinite;animation-delay:-15s}
     .movember-moustache.m4{top:25%;width:62px;opacity:.65;animation:moustache-fly2 19s linear infinite;animation-delay:-4s}
     .movember-moustache svg{width:100%;height:auto;display:block}
-    .movember-banner{display:flex;align-items:center;justify-content:center;gap:6px;background:linear-gradient(90deg,#0A2A4A,#1B5FA0,#0A2A4A);color:#E8F4FF;font-size:11px;font-weight:700;padding:5px 12px;letter-spacing:.04em;border-bottom:1px solid #3A80C0;flex-shrink:0}
+    .movember-banner{display:flex;align-items:center;justify-content:center;gap:6px;background:linear-gradient(90deg,#0A2A4A,#1B5FA0,#0A2A4A);color:#E8F4FF;font-size:12px;font-weight:700;padding:5px 12px;letter-spacing:.04em;border-bottom:1px solid #3A80C0;flex-shrink:0}
 
     /* ════════════════════════════════════════════════════
        NOËL — thème 10–24 déc, spécial 25 déc
@@ -1001,7 +1001,7 @@
     .noel-character.lutin2{top:15%;font-size:24px;opacity:.65;animation:noel-fly 32s linear infinite;animation-delay:-14s}
     .snow-flake{position:fixed;pointer-events:none;z-index:997;font-size:14px;opacity:0;animation:snow-fall linear infinite;will-change:transform}
     .traineau{position:fixed;top:8%;z-index:1000;font-size:54px;pointer-events:none;will-change:transform;filter:drop-shadow(0 4px 12px rgba(180,30,30,.3));animation:traineau-cross 8s linear forwards}
-    .noel-banner{display:flex;align-items:center;justify-content:center;gap:6px;background:linear-gradient(90deg,#5A0A0A,#B01515,#5A0A0A);color:#FFF5F5;font-size:11px;font-weight:700;padding:5px 12px;letter-spacing:.04em;border-bottom:1px solid #901010;flex-shrink:0}
+    .noel-banner{display:flex;align-items:center;justify-content:center;gap:6px;background:linear-gradient(90deg,#5A0A0A,#B01515,#5A0A0A);color:#FFF5F5;font-size:12px;font-weight:700;padding:5px 12px;letter-spacing:.04em;border-bottom:1px solid #901010;flex-shrink:0}
 
     /* ════════════════════════════════════════════════════
        NOUVEL AN — compte à rebours 29–31 déc, feux 1–5 jan
@@ -1023,7 +1023,7 @@
       letter-spacing:.06em;border-bottom:1px solid rgba(200,160,50,.4);
       flex-shrink:0;font-family:monospace;
     }
-    .ny-countdown-bar .ny-label{font-size:10px;font-weight:600;color:#A090D0;letter-spacing:.08em;font-family:inherit}
+    .ny-countdown-bar .ny-label{font-size:12px;font-weight:600;color:#A090D0;letter-spacing:.08em;font-family:inherit}
     .ny-countdown-bar .ny-digits{color:#F8E060;font-size:15px;letter-spacing:.1em}
 
     /* Pop-up Bonne Année */
@@ -1061,7 +1061,72 @@
     .firework-container{position:fixed;inset:0;z-index:9998;pointer-events:none;overflow:hidden}
     .fw-star{position:absolute;width:6px;height:6px;border-radius:50%;animation:firework-star 1.2s ease-out forwards;will-change:transform,opacity}
 
-  </style>
+  
+/* ═════ v83 — ergonomie, lisibilité, mode sombre ═════ */
+:root{--tap:44px;--brand:#C8102E}
+html{-webkit-text-size-adjust:100%}
+body{font-size:15px;line-height:1.4}
+.header{padding:calc(6px + env(safe-area-inset-top)) max(10px,env(safe-area-inset-left)) 6px max(10px,env(safe-area-inset-left));min-height:60px}
+.bottom-nav{padding-bottom:max(4px,env(safe-area-inset-bottom))}
+.nav-item{min-height:56px;font-size:12px;gap:3px;padding:8px 2px}
+.nav-item span:first-child{display:flex;align-items:center;justify-content:center;height:26px}
+.nav-item.active{color:var(--brand)}
+.nav-item.active span:first-child{background:rgba(200,16,46,.1);border-radius:14px;width:52px}
+.menu-btn{order:2;width:var(--tap);height:var(--tap);border-radius:50%;border:1px solid var(--border);background:var(--bg2);color:var(--text);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.hdr-menu-bg{display:none;position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.25)}
+.hdr-menu-bg.open{display:block}
+.hdr-menu{display:none;position:fixed;z-index:201;top:calc(env(safe-area-inset-top) + 62px);right:max(10px,env(safe-area-inset-right));width:min(300px,calc(100vw - 20px));background:var(--bg);border:1px solid var(--border2);border-radius:16px;box-shadow:0 12px 36px rgba(0,0,0,.28);padding:6px}
+.hdr-menu.open{display:block}
+.hm-item{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:0 12px;border:none;background:none;border-radius:10px;font:600 15px/1.2 inherit;font-family:inherit;color:var(--text);text-decoration:none;cursor:pointer;text-align:left;box-sizing:border-box}
+.hm-item:active,.hm-item:hover{background:var(--bg2)}
+.hm-switch{justify-content:space-between;border-top:1px solid var(--border);border-radius:0 0 10px 10px;margin-top:4px}
+.hm-switch input{position:absolute;opacity:0;pointer-events:none}
+.hm-track{width:46px;height:26px;border-radius:99px;background:var(--bg3);border:1px solid var(--border2);position:relative;transition:background .2s;flex-shrink:0}
+.hm-thumb{position:absolute;top:2px;left:2px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .2s}
+.hm-switch input:checked+.hm-track{background:#0E7A4F;border-color:#0E7A4F}
+.hm-switch input:checked+.hm-track .hm-thumb{transform:translateX(20px)}
+.install-banner{display:none!important}
+.rrow-join{min-height:40px;padding:8px 14px;font-size:13px}
+.rrow-main{padding-top:12px;padding-bottom:12px}
+.tab-sub-btn,.edit-type-btn,.fv4-type-btn,.fv4-pbtn,.role-choice-btn,.dist-choice-btn{min-height:40px}
+.choice-btn{min-height:64px}
+.choice-btn.sel-b{background:#ECE6FB;border-color:#5232B8;color:#5232B8}
+.status-choice{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.btn,.btn-sm{min-height:44px}
+input,select,textarea{font-size:16px!important}
+.member-filter{width:100%;box-sizing:border-box;height:46px;border-radius:12px;border:1.5px solid var(--border2);background:var(--bg2);color:var(--text);padding:0 14px;font:inherit;font-size:16px}
+.alpha-sb-letter{font-size:12px;width:26px;line-height:1.55;font-weight:700}
+#alpha-sidebar,#alpha-sidebar-add{width:26px!important}
+.rl-av,.sbc-av,.av-xs,.mcb-av{font-size:12px}
+.opt-details{margin-top:12px}
+.opt-details>summary{list-style:none;cursor:pointer;min-height:48px;display:flex;align-items:center;padding:0 14px;border:1.5px dashed var(--border2);border-radius:14px;font-weight:700;font-size:14px;color:var(--text2)}
+.opt-details>summary::-webkit-details-marker{display:none}
+.opt-details[open]>summary{margin-bottom:10px}
+.ce-row{display:grid;grid-template-columns:1fr;gap:2px;padding:10px 12px;border:1px solid var(--border);border-radius:12px;margin-bottom:8px;background:var(--bg2)}
+.ce-lbl{font-size:12px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.05em}
+.ce-old{font-size:14px;color:var(--text3);text-decoration:line-through;word-break:break-word}
+.ce-new{font-size:15px;font-weight:700;color:var(--text);word-break:break-word}
+.no-decor .bat,.no-decor .pumpkin,.no-decor .ghost,.no-decor .witch,.no-decor .halloween-monster,.no-decor .movember-moustache,.no-decor .snow-flake,.no-decor .traineau,.no-decor .noel-character,.no-decor .firework-container,.no-decor .fw-star,.no-decor .ny-popup,.no-decor .ny-countdown-bar,.no-decor .noel-banner,.no-decor .movember-banner,.no-decor .hw-sound-btn,.no-decor #halloween-banner{display:none!important}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .bat,.pumpkin,.ghost,.witch,.halloween-monster,.movember-moustache,.snow-flake,.traineau,.noel-character,.firework-container,.fw-star{display:none!important}
+}
+@media (prefers-color-scheme:dark){
+  .race-card,.card-head,.fv4-card,.race-card .card-head{background:var(--bg2)!important}
+  .race-card{box-shadow:0 2px 12px rgba(0,0,0,.4),0 0 0 1px var(--border)}
+  .race-card.trail .date-col,.race-card.route .date-col,.race-card.ultra .date-col{background:var(--bg3)}
+  .race-card .dist-tag{background:var(--bg3)!important;color:var(--text)!important;border-color:var(--border2)!important}
+  .race-card .race-type{background:var(--bg3)!important;color:var(--text)!important}
+  .rrow-join.none{background:var(--green-bg);color:var(--green-text)}
+  .ce-row{background:var(--bg3)}
+}
+.rrow-dists{white-space:nowrap}
+.rrow-line2{flex-wrap:wrap;row-gap:6px}
+.rrow-line3{margin-top:6px}
+.rrow-people-left{display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center}
+.rrow-name{font-size:16px;font-weight:700}
+#modal-confirm-edit{z-index:400}
+</style>
 </head>
 <body>
 
@@ -1560,29 +1625,16 @@
       </div>
     </div>
 
-    <!-- Col 2 : 3 boutons liens empilés au centre -->
-    <div style="flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:4px;padding:4px 2px">
-      <a class="fb-link" href="https://www.facebook.com/p/La-Fraise-Athl%C3%A9tique-du-Taillan-100067896561321/?locale=fr_FR" target="_blank" rel="noopener" style="width:105px;justify-content:center;padding:4px 6px;font-size:10px;gap:4px">
-        <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="#1877F2"><path d="M24 12.073C24 5.404 18.627 0 12 0S0 5.404 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.514c-1.491 0-1.956.93-1.956 1.886v2.268h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
-        Suivez-nous
-      </a>
-      <a class="fb-link" href="https://www.instagram.com/lafraiseathletiquedutaillan?bqrl=NDFvZWp3ZmIyOXNi" target="_blank" rel="noopener" style="width:105px;justify-content:center;padding:4px 6px;font-size:10px;gap:4px;background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);border-color:transparent;color:#fff">
-        <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="#fff"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-        Instagram
-      </a>
-      <button type="button" id="help-btn" onclick="openContextHelp()" class="trail-link" style="width:105px;justify-content:center;border-color:#7C3AED;background:#EDE9FE;color:#7C3AED;cursor:pointer;font-family:inherit;font-size:10px;padding:4px 6px">💜 Aide</button>
-    </div>
+    <div style="flex:1"></div>
 
     <!-- Col 3 : bouton ajout + nom membre -->
-    <div style="flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:5px;min-width:0">
-      <button id="btn-new-member" onclick="goToNewMember()" style="display:none;align-items:center;gap:4px;background:#185FA5;color:#fff;border:none;border-radius:99px;padding:5px 10px;font-size:11px;font-weight:700;cursor:pointer;font-family:inherit;white-space:nowrap">
-        <span style="font-size:14px;line-height:1">＋</span> Ajout membre
-      </button>
-      <div class="user-chip" id="user-chip" onclick="toggleDropdown(event)" style="flex-direction:column;gap:2px;padding:4px 8px;align-items:center">
+    <div style="flex-shrink:0;display:flex;flex-direction:row;align-items:center;gap:8px;min-width:0">
+      <button type="button" id="menu-btn" class="menu-btn" aria-label="Menu" aria-haspopup="true" aria-expanded="false" onclick="toggleHdrMenu(event)"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></button>
+      <div class="user-chip" id="user-chip" role="button" tabindex="0" aria-label="Changer de membre" onclick="toggleDropdown(event)" style="flex-direction:column;gap:2px;padding:4px 10px;align-items:center;order:1;min-height:44px;justify-content:center">
         <div style="display:flex;align-items:center;gap:5px">
           <div class="av-xs" id="hdr-av"></div>
-          <span id="hdr-name" style="font-size:11px"></span>
-          <span style="font-size:11px;color:var(--text3);transition:transform 0.2s">▾</span>
+          <span id="hdr-name" style="font-size:12px"></span>
+          <span style="font-size:12px;color:var(--text3);transition:transform 0.2s">▾</span>
         </div>
         <div class="user-dropdown" id="user-dropdown" onclick="event.stopPropagation()">
           <div class="user-dropdown-search">
@@ -1597,7 +1649,7 @@
   <!-- Bannière Halloween (visible 25–31 oct) -->
   <div id="halloween-banner" style="display:none" class="halloween-banner">
     <span>🎃 &nbsp;Semaine Halloween — Bonne course à tous les coureurs masqués !&nbsp; 🦇</span>
-    <button onclick="disableHalloween()" style="margin-left:10px;background:rgba(255,255,255,.12);border:1px solid rgba(255,150,50,.4);color:#FFB870;font-size:10px;font-weight:700;padding:3px 8px;border-radius:99px;cursor:pointer;font-family:inherit;white-space:nowrap">✕ Mode normal</button>
+    <button onclick="disableHalloween()" style="margin-left:10px;background:rgba(255,255,255,.12);border:1px solid rgba(255,150,50,.4);color:#FFB870;font-size:12px;font-weight:700;padding:3px 8px;border-radius:99px;cursor:pointer;font-family:inherit;white-space:nowrap">✕ Mode normal</button>
   </div>
   <script>
   (function(){
@@ -1631,10 +1683,10 @@
     </div>
     <div class="tab-sub" style="margin-bottom:0">
       <button class="tab-sub-btn evt-pill-all active" id="evt-filter-all" onclick="filterEvts('all')">Tous</button>
-      <button class="tab-sub-btn evt-pill-repas" id="evt-filter-repas" onclick="filterEvts('repas')">🍽 Repas</button>
-      <button class="tab-sub-btn evt-pill-ag" id="evt-filter-ag" onclick="filterEvts('ag')">📋 AG</button>
-      <button class="tab-sub-btn evt-pill-benevole" id="evt-filter-benevole" onclick="filterEvts('benevole')">🙌 Bénév.</button>
-      <button class="tab-sub-btn evt-pill-sortie" id="evt-filter-sortie" onclick="filterEvts('sortie')">🏃 Sorties</button>
+      <button class="tab-sub-btn evt-pill-repas" id="evt-filter-repas" onclick="filterEvts('repas')">Repas</button>
+      <button class="tab-sub-btn evt-pill-ag" id="evt-filter-ag" onclick="filterEvts('ag')">AG</button>
+      <button class="tab-sub-btn evt-pill-benevole" id="evt-filter-benevole" onclick="filterEvts('benevole')">Bénévolat</button>
+      <button class="tab-sub-btn evt-pill-sortie" id="evt-filter-sortie" onclick="filterEvts('sortie')">Sorties</button>
     </div>
   </div>
 
@@ -1683,6 +1735,7 @@
         <button type="button" onclick="document.getElementById('modal-help-membres').classList.add('open')" style="width:26px;height:26px;border-radius:50%;border:1.5px solid var(--border2);background:var(--bg2);color:var(--text3);font-size:13px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:inherit">?</button>
       </div>
       <div class="stats-grid" id="stats-grid"></div>
+      <div style="padding:4px 0 8px"><input type="search" id="member-filter" class="member-filter" placeholder="Rechercher un membre…" aria-label="Rechercher un membre" oninput="filterMemberList(this.value)" autocomplete="off"></div>
       <div style="display:flex;gap:0;position:relative">
         <div id="runner-list" style="flex:1;min-width:0"></div>
         <div id="alpha-sidebar" style="width:20px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;padding-top:4px;gap:1px;position:sticky;top:60px;align-self:flex-start;max-height:calc(100vh - 120px);overflow-y:auto"></div>
@@ -1758,6 +1811,7 @@
           </div>
 
           <!-- BLOC 3 : liens -->
+          <details class="opt-details"><summary>🔗 Inscriptions et liens (facultatif)</summary>
           <div class="fv4-card fc-links">
             <div class="fv4-block-head">
               <span class="fv4-block-icon">🔗</span>
@@ -1788,6 +1842,7 @@
               </div>
             </div>
           </div>
+          </details>
 
           <button class="fv4-submit" id="btn-add-race" onclick="addRace()">＋ Ajouter la course</button>
         </div>
@@ -1818,7 +1873,7 @@
                     <input type="text" id="m-nom" placeholder="ex. Mar" oninput="updatePreview()">
                   </div>
                 </div>
-                <div style="font-size:11px;font-weight:600;color:var(--text2);margin-bottom:8px">Rôle</div>
+                <div style="font-size:12px;font-weight:600;color:var(--text2);margin-bottom:8px">Rôle</div>
                 <div class="fb-role-row">
                   <button class="fb-role-btn sel" id="role-coureur" onclick="setRole('Coureur',this)">🏃 Coureur</button>
                   <button class="fb-role-btn" id="role-bureau" onclick="setRole('Bureau',this)">🏅 Bureau</button>
@@ -1843,9 +1898,9 @@
     <div style="margin-top:0">
       <!-- Scroll horizontal événements à venir -->
       <div id="evt-hscroll-wrap" style="display:none;padding-top:6px">
-        <div style="font-size:10px;font-weight:600;color:var(--text3);letter-spacing:.03em;margin-bottom:5px;display:flex;align-items:center;justify-content:space-between">
+        <div style="font-size:12px;font-weight:600;color:var(--text3);letter-spacing:.03em;margin-bottom:5px;display:flex;align-items:center;justify-content:space-between">
           <span id="evt-upcoming-label"></span>
-          <button id="evt-show-past-btn" onclick="toggleShowPastEvts()" style="font-size:10px;font-weight:600;color:var(--text3);background:none;border:none;cursor:pointer;padding:0;text-decoration:underline">📁 Passés</button>
+          <button id="evt-show-past-btn" onclick="toggleShowPastEvts()" style="font-size:12px;font-weight:600;color:var(--text3);background:none;border:none;cursor:pointer;padding:0;text-decoration:underline">📁 Passés</button>
         </div>
         <div class="evt-hscroll" id="evt-hscroll"></div>
         <!-- Panneau détail de l'événement sélectionné -->
@@ -1858,12 +1913,21 @@
     </div>
   </div>
 
-  <nav class="bottom-nav">
-    <button class="nav-item active" id="nav-evenements" onclick="switchTab('evenements')"><span>🎉</span><span>Évènements</span></button>
-    <button class="nav-item" id="nav-courses" onclick="switchTab('courses')"><span>📅</span><span>Courses</span></button>
-    <button class="nav-item" id="nav-historique" onclick="switchTab('historique')"><span>🏆</span><span>Historique</span></button>
-    <button class="nav-item" id="nav-membres" onclick="switchTab('membres')"><span>👥</span><span>Membres</span></button>
-    <button class="nav-item" id="nav-ajouter" onclick="switchTab('ajouter')"><span>＋</span><span>Ajouter</span></button>
+<div id="hdr-menu-bg" class="hdr-menu-bg" onclick="closeHdrMenu()"></div>
+  <div id="hdr-menu" class="hdr-menu" role="menu" aria-label="Menu">
+    <a class="hm-item" role="menuitem" href="https://www.facebook.com/p/La-Fraise-Athl%C3%A9tique-du-Taillan-100067896561321/?locale=fr_FR" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1877F2" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.03 1.79-4.7 4.53-4.7 1.31 0 2.69.24 2.69.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.62 23.09 24 18.1 24 12.07z"/></svg>Facebook du club</a>
+    <a class="hm-item" role="menuitem" href="https://www.instagram.com/lafraiseathletiquedutaillan?bqrl=NDFvZWp3ZmIyOXNi" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C13584" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#C13584"/></svg>Instagram</a>
+    <button type="button" id="help-btn" class="hm-item" role="menuitem" onclick="closeHdrMenu();openContextHelp()"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.6 2.6 0 1 1 3.6 2.4c-.7.4-1.1.9-1.1 1.6M12 17h.01"/></svg>Aide</button>
+    <button type="button" id="menu-install" class="hm-item" role="menuitem" onclick="installApp()"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19h14"/></svg>Installer l’application</button>
+    <button type="button" id="btn-new-member" class="hm-item" role="menuitem" onclick="closeHdrMenu();goToNewMember()" style="display:none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="8" r="3.5"/><path d="M3.5 20c0-3.6 2.9-6 6.5-6M18 14v6M15 17h6"/></svg>Ajouter un membre</button>
+    <label class="hm-item hm-switch" role="menuitemcheckbox" id="decor-row"><span>Décors de saison</span><input type="checkbox" id="decor-toggle" onchange="setDecor(this.checked)"><span class="hm-track"><span class="hm-thumb"></span></span></label>
+  </div>
+  <nav class="bottom-nav" aria-label="Navigation principale">
+    <button class="nav-item active" id="nav-evenements" onclick="switchTab('evenements')"><span><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-12 8 8-12 4z"/><path d="M14 4v2M19 9h2M17 6l1.5-1.5M10 4.5l.5 1.5"/></svg></span><span>Évènements</span></button>
+    <button class="nav-item" id="nav-courses" onclick="switchTab('courses')"><span><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><span>Courses</span></button>
+    <button class="nav-item" id="nav-historique" onclick="switchTab('historique')"><span><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0V4zM8 6H4.5a2.5 2.5 0 0 0 3 3M16 6h3.5a2.5 2.5 0 0 1-3 3M12 13v4M8.5 20h7"/></svg></span><span>Historique</span></button>
+    <button class="nav-item" id="nav-membres" onclick="switchTab('membres')"><span><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 5.2a3.2 3.2 0 0 1 0 5.6M18 14.4c1.8.8 3 2.7 3 5.6"/></svg></span><span>Membres</span></button>
+    <button class="nav-item" id="nav-ajouter" onclick="switchTab('ajouter')"><span><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span><span>Ajouter</span></button>
   </nav>
 </div>
 
@@ -1874,11 +1938,11 @@
     <div class="modal-title" id="nevt-modal-title">🎉 Nouvel événement</div>
     <div style="display:flex;flex-direction:column;gap:12px;margin-top:4px">
       <div>
-        <label style="font-size:11px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.07em;display:block;margin-bottom:5px">Titre *</label>
+        <label style="font-size:12px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.07em;display:block;margin-bottom:5px">Titre *</label>
         <input id="nevt-titre" type="text" placeholder="Nom de l'événement…" style="width:100%;border:1.5px solid var(--border2);border-radius:10px;padding:10px 12px;font-size:14px;font-family:inherit;color:var(--text);background:var(--bg2);outline:none;box-sizing:border-box">
       </div>
       <div>
-        <label style="font-size:11px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.07em;display:block;margin-bottom:5px">Type *</label>
+        <label style="font-size:12px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.07em;display:block;margin-bottom:5px">Type *</label>
         <select id="nevt-type" onchange="onEvtTypeChange()" style="width:100%;border:1.5px solid var(--border2);border-radius:10px;padding:10px 12px;font-size:14px;font-family:inherit;color:var(--text);background:var(--bg2);outline:none;box-sizing:border-box">
           <option value="repas">🍽 Repas / Soirée</option>
           <option value="ag">📋 AG / Réunion</option>
@@ -1888,24 +1952,24 @@
       </div>
       <div style="display:flex;gap:8px">
         <div style="flex:1">
-          <label style="font-size:11px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.07em;display:block;margin-bottom:5px">Date *</label>
+          <label style="font-size:12px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.07em;display:block;margin-bottom:5px">Date *</label>
           <input id="nevt-date" type="date" style="width:100%;border:1.5px solid var(--border2);border-radius:10px;padding:10px 12px;font-size:14px;font-family:inherit;color:var(--text);background:var(--bg2);outline:none;box-sizing:border-box">
         </div>
         <div style="flex:0 0 90px">
-          <label style="font-size:11px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.07em;display:block;margin-bottom:5px">Heure</label>
+          <label style="font-size:12px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.07em;display:block;margin-bottom:5px">Heure</label>
           <input id="nevt-heure" type="text" placeholder="19h30" style="width:100%;border:1.5px solid var(--border2);border-radius:10px;padding:10px 12px;font-size:14px;font-family:inherit;color:var(--text);background:var(--bg2);outline:none;box-sizing:border-box">
         </div>
       </div>
       <div>
-        <label style="font-size:11px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.07em;display:block;margin-bottom:5px">Lieu</label>
+        <label style="font-size:12px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.07em;display:block;margin-bottom:5px">Lieu</label>
         <input id="nevt-lieu" type="text" placeholder="Salle des fêtes, restaurant…" style="width:100%;border:1.5px solid var(--border2);border-radius:10px;padding:10px 12px;font-size:14px;font-family:inherit;color:var(--text);background:var(--bg2);outline:none;box-sizing:border-box">
       </div>
       <div>
-        <label style="font-size:11px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.07em;display:block;margin-bottom:5px">Description</label>
+        <label style="font-size:12px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.07em;display:block;margin-bottom:5px">Description</label>
         <textarea id="nevt-desc" placeholder="Infos complémentaires…" rows="3" style="width:100%;border:1.5px solid var(--border2);border-radius:10px;padding:10px 12px;font-size:14px;font-family:inherit;color:var(--text);background:var(--bg2);outline:none;box-sizing:border-box;resize:none"></textarea>
       </div>
       <div id="nevt-course-wrap" style="display:none">
-        <label style="font-size:11px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.07em;display:block;margin-bottom:5px">🏁 Course liée (bénévolat)</label>
+        <label style="font-size:12px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.07em;display:block;margin-bottom:5px">🏁 Course liée (bénévolat)</label>
         <select id="nevt-course-id" style="width:100%;border:1.5px solid #B0CFF5;border-radius:10px;padding:10px 12px;font-size:14px;font-family:inherit;color:var(--text);background:#F0F6FF;outline:none;box-sizing:border-box">
           <option value="">— Aucune course liée —</option>
         </select>
@@ -1930,7 +1994,7 @@
         <input type="text" id="mp-chrono-input" placeholder="HH:MM:SS" maxlength="8" oninput="formatChronoInput(this)">
         <button class="btn btn-primary btn-sm" onclick="saveChrono()"><span style="font-size:13px">✓</span>Enregistrer</button>
       </div>
-      <div class="chrono-hint">Format : heures:minutes:secondes — ex. 01:45:32</div>
+      <div class="chrono-hint">Tape les chiffres, les « : » se mettent tout seuls — ex. 014532 donne 01:45:32 · moins d’une heure : 4532 donne 45:32</div>
     </div>
     <div style="margin-top:16px">
       <button class="btn" style="width:100%;justify-content:center" onclick="closeModal('modal-participants')">Fermer</button>
@@ -1949,7 +2013,7 @@
       <button class="btn btn-primary" style="justify-content:center" onclick="genererBilan();closeModal('modal-bilan')">
         <span style="font-size:15px">📊</span>Ouvrir le rapport
       </button>
-      <div style="font-size:11px;color:var(--text3);text-align:center">Une nouvelle fenêtre s'ouvre — cliquez sur 🖨 Imprimer pour sauvegarder en PDF</div>
+      <div style="font-size:12px;color:var(--text3);text-align:center">Une nouvelle fenêtre s'ouvre — cliquez sur 🖨 Imprimer pour sauvegarder en PDF</div>
     </div>
     <button class="btn" style="width:100%;justify-content:center" onclick="closeModal('modal-bilan')">Fermer</button>
   </div>
@@ -1966,7 +2030,7 @@
     <div id="confirm-identity-member" style="display:flex;align-items:center;gap:12px;padding:12px;background:var(--bg2);border-radius:var(--radius-md);border:0.5px solid var(--border);margin-bottom:10px"></div>
     <!-- Sélecteur de membre alternatif -->
     <div id="confirm-identity-picker" style="display:none;margin-bottom:14px">
-      <div style="font-size:11px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px">Choisir un autre membre</div>
+      <div style="font-size:12px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px">Choisir un autre membre</div>
       <input id="confirm-identity-search" type="text" placeholder="Rechercher un prénom…" oninput="filterIdentityList(this.value)" style="width:100%;padding:9px 12px;border-radius:10px;border:1.5px solid var(--border2);background:var(--bg2);color:var(--text);font-size:13px;outline:none;margin-bottom:8px">
       <div id="confirm-identity-list" style="max-height:160px;overflow-y:auto;display:flex;flex-direction:column;gap:3px"></div>
     </div>
@@ -1988,6 +2052,7 @@
     <div class="status-choice">
       <button class="choice-btn" id="btn-i" onclick="selectStatus('interested')"><span style="font-size:16px">★</span>Intéressé(e)</button>
       <button class="choice-btn" id="btn-c" onclick="selectStatus('confirmed')"><span style="font-size:16px">✓</span>Inscrit(e)</button>
+      <button class="choice-btn" id="btn-b" onclick="selectStatus('benevole')"><span style="font-size:16px">🙋</span>Bénévole</button>
     </div>
     <!-- Sélecteur de rôle (visible seulement si Inscrit) -->
     <div id="modal-role-section" style="display:none;margin-bottom:12px;background:var(--bg2);border-radius:var(--radius-md);padding:12px">
@@ -1998,7 +2063,7 @@
         <button type="button" class="role-choice-btn" data-role="les_deux">🏃+🙋 Les deux</button>
       </div>
     </div>
-    <p class="modal-hint">Intéressé = je pense y aller · Inscrit = dossard confirmé</p>
+    <p class="modal-hint">Intéressé : je pense y aller · Inscrit : dossard confirmé · Bénévole : je donne un coup de main</p>
     <div id="modal-dist-section" style="display:none;margin-bottom:16px">
       <div class="dist-choice-label">Sur quelle distance ?</div>
       <div class="dist-choice-list" id="modal-dist-list"></div>
@@ -2008,7 +2073,7 @@
     <div style="display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-top:0.5px solid var(--border);margin-bottom:14px">
       <div>
         <div style="font-size:13px;font-weight:500;color:var(--text)">Marquer comme complet</div>
-        <div style="font-size:11px;color:var(--text3);margin-top:2px">Les inscriptions sont fermées / sold out</div>
+        <div style="font-size:12px;color:var(--text3);margin-top:2px">Les inscriptions sont fermées / sold out</div>
       </div>
       <label style="position:relative;display:inline-flex;align-items:center;cursor:pointer">
         <input type="checkbox" id="sold-out-toggle" style="opacity:0;position:absolute;width:0;height:0" onchange="toggleSoldOut()">
@@ -2039,24 +2104,24 @@
     </div>
     <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:16px">
       <div style="padding:12px;background:var(--bg2);border-radius:var(--radius-md)">
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">👤 Choisir son profil d'abord</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">👤 Choisir son profil d'abord</div>
         <div style="font-size:13px;color:var(--text);line-height:1.55">En haut à droite, touche ton prénom pour te connecter. Toutes les inscriptions sont enregistrées sous ce profil.</div>
       </div>
       <div style="padding:12px;background:var(--bg2);border-radius:var(--radius-md)">
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:10px">🏁 S'inscrire à une course</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:10px">🏁 S'inscrire à une course</div>
         <div style="display:flex;flex-direction:column;gap:8px">
-          <div style="display:flex;gap:10px;align-items:flex-start"><div style="width:20px;height:20px;border-radius:50%;background:#185FA5;color:white;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0">1</div><div style="font-size:13px;color:var(--text);line-height:1.45">Touche le bouton de statut sur une course pour ouvrir le panneau d'inscription.</div></div>
-          <div style="display:flex;gap:10px;align-items:flex-start"><div style="width:20px;height:20px;border-radius:50%;background:#185FA5;color:white;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0">2</div><div style="font-size:13px;color:var(--text);line-height:1.45">Choisis ton statut : <span style="padding:1px 7px;border-radius:99px;background:var(--amber-bg);color:var(--amber-text);font-size:11px;font-weight:600">★ Intéressé(e)</span> = je pense y aller · <span style="padding:1px 7px;border-radius:99px;background:var(--green-bg);color:var(--green-text);font-size:11px;font-weight:600">✓ Inscrit(e)</span> = dossard confirmé.</div></div>
-          <div style="display:flex;gap:10px;align-items:flex-start"><div style="width:20px;height:20px;border-radius:50%;background:#185FA5;color:white;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0">3</div><div style="font-size:13px;color:var(--text);line-height:1.45">Si Inscrit(e), précise ton rôle : 🏃 Coureur, 🙋 Bénévole, ou les deux.</div></div>
-          <div style="display:flex;gap:10px;align-items:flex-start"><div style="width:20px;height:20px;border-radius:50%;background:#185FA5;color:white;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0">4</div><div style="font-size:13px;color:var(--text);line-height:1.45">Sélectionne ta distance si plusieurs sont proposées, puis <strong>Enregistrer</strong>.</div></div>
+          <div style="display:flex;gap:10px;align-items:flex-start"><div style="width:20px;height:20px;border-radius:50%;background:#185FA5;color:white;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0">1</div><div style="font-size:13px;color:var(--text);line-height:1.45">Touche le bouton de statut sur une course pour ouvrir le panneau d'inscription.</div></div>
+          <div style="display:flex;gap:10px;align-items:flex-start"><div style="width:20px;height:20px;border-radius:50%;background:#185FA5;color:white;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0">2</div><div style="font-size:13px;color:var(--text);line-height:1.45">Choisis ton statut : <span style="padding:1px 7px;border-radius:99px;background:var(--amber-bg);color:var(--amber-text);font-size:12px;font-weight:600">★ Intéressé(e)</span> = je pense y aller · <span style="padding:1px 7px;border-radius:99px;background:var(--green-bg);color:var(--green-text);font-size:12px;font-weight:600">✓ Inscrit(e)</span> = dossard confirmé.</div></div>
+          <div style="display:flex;gap:10px;align-items:flex-start"><div style="width:20px;height:20px;border-radius:50%;background:#185FA5;color:white;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0">3</div><div style="font-size:13px;color:var(--text);line-height:1.45">Si Inscrit(e), précise ton rôle : 🏃 Coureur, 🙋 Bénévole, ou les deux.</div></div>
+          <div style="display:flex;gap:10px;align-items:flex-start"><div style="width:20px;height:20px;border-radius:50%;background:#185FA5;color:white;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0">4</div><div style="font-size:13px;color:var(--text);line-height:1.45">Sélectionne ta distance si plusieurs sont proposées, puis <strong>Enregistrer</strong>.</div></div>
         </div>
       </div>
       <div style="padding:12px;background:var(--bg2);border-radius:var(--radius-md)">
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">✏️ Modifier une course</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">✏️ Modifier une course</div>
         <div style="font-size:13px;color:var(--text);line-height:1.55">Le bouton <strong>✏️ Modifier</strong> (visible sur les courses à venir) permet de corriger le nom, la date, les distances, le lien d'inscription ou de résultats. Visible par tous immédiatement.</div>
       </div>
       <div style="padding:10px 12px;background:var(--amber-bg);border-radius:var(--radius-md);border-left:3px solid var(--amber-border)">
-        <div style="font-size:11px;font-weight:700;color:var(--amber-text);margin-bottom:3px">💡 Légende des couleurs</div>
+        <div style="font-size:12px;font-weight:700;color:var(--amber-text);margin-bottom:3px">💡 Légende des couleurs</div>
         <div style="font-size:12px;color:var(--amber-text);line-height:1.5">
           <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#1D9E75;margin-right:4px;vertical-align:middle"></span>Vert = Inscrit ·
           <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#EF9F27;margin-right:4px;vertical-align:middle"></span>Orange = Intéressé ·
@@ -2081,19 +2146,19 @@
     </div>
     <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:16px">
       <div style="padding:12px;background:var(--bg2);border-radius:var(--radius-md)">
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">📅 Les courses passées</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">📅 Les courses passées</div>
         <div style="font-size:13px;color:var(--text);line-height:1.55">Toutes les courses dont la date est dépassée apparaissent ici, triées du plus récent au plus ancien. Touche une course pour déplier les participants et les chronos.</div>
       </div>
       <div style="padding:12px;background:var(--bg2);border-radius:var(--radius-md)">
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">⏱ Saisir un chrono</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">⏱ Saisir un chrono</div>
         <div style="font-size:13px;color:var(--text);line-height:1.55">Touche ton nom dans une course passée pour ouvrir le panneau et saisir ton chrono. Format : <strong>HH:MM:SS</strong> ou <strong>MM:SS</strong>. Le chrono apparaît classé parmi les autres participants.</div>
       </div>
       <div style="padding:12px;background:var(--bg2);border-radius:var(--radius-md)">
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">📊 Générer le bilan</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">📊 Générer le bilan</div>
         <div style="font-size:13px;color:var(--text);line-height:1.55">Le bouton <strong>Générer le bilan</strong> crée un rapport PDF de la saison en cours (sept → août) : chronos par course, meilleurs temps par distance, palmarès des membres et bénévoles.</div>
       </div>
       <div style="padding:10px 12px;background:var(--amber-bg);border-radius:var(--radius-md);border-left:3px solid var(--amber-border)">
-        <div style="font-size:11px;font-weight:700;color:var(--amber-text);margin-bottom:3px">💡 Légende des couleurs</div>
+        <div style="font-size:12px;font-weight:700;color:var(--amber-text);margin-bottom:3px">💡 Légende des couleurs</div>
         <div style="font-size:12px;color:var(--amber-text);line-height:1.5">
           <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#1D9E75;margin-right:4px;vertical-align:middle"></span>Vert = Inscrit ·
           <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#EF9F27;margin-right:4px;vertical-align:middle"></span>Orange = Intéressé ·
@@ -2118,19 +2183,19 @@
     </div>
     <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:16px">
       <div style="padding:12px;background:var(--bg2);border-radius:var(--radius-md)">
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">📊 Les statistiques du club</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">📊 Les statistiques du club</div>
         <div style="font-size:13px;color:var(--text);line-height:1.55">Les tuiles en haut affichent le nombre de membres, d'inscriptions confirmées et de chronos enregistrés sur la saison en cours.</div>
       </div>
       <div style="padding:12px;background:var(--bg2);border-radius:var(--radius-md)">
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">🔤 Navigation alphabétique</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">🔤 Navigation alphabétique</div>
         <div style="font-size:13px;color:var(--text);line-height:1.55">La barre sur la droite permet de sauter directement à une lettre. Touche une initiale pour descendre au bon endroit dans la liste.</div>
       </div>
       <div style="padding:12px;background:var(--bg2);border-radius:var(--radius-md)">
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">👤 Fiche membre</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">👤 Fiche membre</div>
         <div style="font-size:13px;color:var(--text);line-height:1.55">Touche un membre pour voir sa fiche : nombre de sorties cette saison, distances pratiquées, et ses chronos enregistrés.</div>
       </div>
       <div style="padding:10px 12px;background:var(--amber-bg);border-radius:var(--radius-md);border-left:3px solid var(--amber-border)">
-        <div style="font-size:11px;font-weight:700;color:var(--amber-text);margin-bottom:3px">💡 Ajouter un membre</div>
+        <div style="font-size:12px;font-weight:700;color:var(--amber-text);margin-bottom:3px">💡 Ajouter un membre</div>
         <div style="font-size:12px;color:var(--amber-text);line-height:1.5">Pour ajouter un nouveau membre au club, va dans l'onglet <strong>+</strong> et utilise le sous-onglet <strong>Membre</strong>.</div>
       </div>
     </div>
@@ -2151,7 +2216,7 @@
     </div>
     <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:16px">
       <div style="padding:12px;background:var(--bg2);border-radius:var(--radius-md)">
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">⚑ Ajouter une course</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">⚑ Ajouter une course</div>
         <div style="display:flex;flex-direction:column;gap:7px">
           <div style="font-size:13px;color:var(--text);line-height:1.45">Remplis au minimum le <strong>nom</strong> et la <strong>date de la course</strong>. Les autres champs sont optionnels :</div>
           <div style="font-size:12px;color:var(--text2);line-height:1.5;padding-left:8px">
@@ -2164,11 +2229,11 @@
         </div>
       </div>
       <div style="padding:12px;background:var(--bg2);border-radius:var(--radius-md)">
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">➕ Ajouter un membre</div>
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text3);margin-bottom:8px">➕ Ajouter un membre</div>
         <div style="font-size:13px;color:var(--text);line-height:1.55">Saisis le prénom et nom du nouveau coureur. Il apparaîtra dans la liste des membres et pourra être sélectionné comme profil actif.</div>
       </div>
       <div style="padding:10px 12px;background:var(--amber-bg);border-radius:var(--radius-md);border-left:3px solid var(--amber-border)">
-        <div style="font-size:11px;font-weight:700;color:var(--amber-text);margin-bottom:3px">💡 Bon à savoir</div>
+        <div style="font-size:12px;font-weight:700;color:var(--amber-text);margin-bottom:3px">💡 Bon à savoir</div>
         <div style="font-size:12px;color:var(--amber-text);line-height:1.5">Toutes les données sont partagées en temps réel. Toute course ou membre ajouté est visible par tous les membres du club immédiatement.</div>
       </div>
     </div>
@@ -2192,6 +2257,18 @@
   </div>
 </div>
 
+<div class="modal-overlay" id="modal-confirm-edit" role="dialog" aria-modal="true" aria-labelledby="ce-title">
+  <div class="modal">
+    <div class="modal-handle"></div>
+    <div class="modal-title" id="ce-title">Confirmer les changements ?</div>
+    <div class="modal-subtitle" id="confirm-edit-count"></div>
+    <div id="confirm-edit-body" style="margin:10px 0 16px"></div>
+    <div class="modal-actions">
+      <button class="btn btn-sm" onclick="closeModal('modal-confirm-edit')">Revenir</button>
+      <button class="btn btn-primary btn-sm" onclick="confirmEditRace()">Oui, modifier</button>
+    </div>
+  </div>
+</div>
 <div class="modal-overlay" id="modal-edit-race">
   <div class="modal" style="max-height:90dvh;overflow-y:auto">
     <div class="modal-handle"></div>
@@ -2199,19 +2276,19 @@
       <div style="width:34px;height:34px;border-radius:50%;background:#E6F1FB;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0">✏️</div>
       <div>
         <div style="font-size:15px;font-weight:700;color:var(--text)" id="edit-race-title">Modifier la course</div>
-        <div style="font-size:11px;color:var(--text3)" id="edit-race-sub"></div>
+        <div style="font-size:12px;color:var(--text3)" id="edit-race-sub"></div>
       </div>
     </div>
 
     <!-- Nom -->
     <div style="margin-bottom:12px">
-      <label style="font-size:11px;font-weight:600;color:var(--text2);text-transform:uppercase;letter-spacing:0.05em;display:block;margin-bottom:4px">Nom de la course</label>
+      <label style="font-size:12px;font-weight:600;color:var(--text2);text-transform:uppercase;letter-spacing:0.05em;display:block;margin-bottom:4px">Nom de la course</label>
       <input type="text" id="edit-nom" style="width:100%;padding:9px 11px;border-radius:var(--radius-md);border:1.5px solid var(--border2);background:var(--bg2);color:var(--text);font-size:13px;outline:none">
     </div>
 
     <!-- Type -->
     <div style="margin-bottom:12px">
-      <label style="font-size:11px;font-weight:600;color:var(--text2);text-transform:uppercase;letter-spacing:0.05em;display:block;margin-bottom:6px">Type</label>
+      <label style="font-size:12px;font-weight:600;color:var(--text2);text-transform:uppercase;letter-spacing:0.05em;display:block;margin-bottom:6px">Type</label>
       <div style="display:flex;gap:6px">
         <button type="button" class="edit-type-btn" id="edit-type-trail" onclick="setEditType('Trail')">🏔 Trail</button>
         <button type="button" class="edit-type-btn" id="edit-type-route" onclick="setEditType('Route')">🛣 Route</button>
@@ -2222,7 +2299,7 @@
 
     <!-- Distances -->
     <div style="margin-bottom:12px">
-      <label style="font-size:11px;font-weight:600;color:var(--text2);text-transform:uppercase;letter-spacing:0.05em;display:block;margin-bottom:6px">Distances (km)</label>
+      <label style="font-size:12px;font-weight:600;color:var(--text2);text-transform:uppercase;letter-spacing:0.05em;display:block;margin-bottom:6px">Distances (km)</label>
       <div style="display:flex;gap:6px;margin-bottom:6px">
         <input type="number" id="edit-dist-input" placeholder="ex. 21" inputmode="numeric" style="flex:1;padding:8px 10px;border-radius:var(--radius-md);border:1.5px solid var(--border2);background:var(--bg2);color:var(--text);font-size:13px;outline:none" onkeydown="if(event.key==='Enter'){event.preventDefault();addEditDistTag()}">
         <button type="button" class="btn btn-primary btn-sm" onclick="addEditDistTag()">＋</button>
@@ -2233,11 +2310,11 @@
     <!-- Localisation -->
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px">
       <div>
-        <label style="font-size:11px;font-weight:600;color:var(--text2);text-transform:uppercase;letter-spacing:0.05em;display:block;margin-bottom:4px">📍 Ville</label>
+        <label style="font-size:12px;font-weight:600;color:var(--text2);text-transform:uppercase;letter-spacing:0.05em;display:block;margin-bottom:4px">📍 Ville</label>
         <input type="text" id="edit-ville" placeholder="ex. Bordeaux" style="width:100%;padding:8px 10px;border-radius:var(--radius-md);border:1.5px solid var(--border2);background:var(--bg2);color:var(--text);font-size:13px;outline:none">
       </div>
       <div>
-        <label style="font-size:11px;font-weight:600;color:var(--text2);text-transform:uppercase;letter-spacing:0.05em;display:block;margin-bottom:4px">Département</label>
+        <label style="font-size:12px;font-weight:600;color:var(--text2);text-transform:uppercase;letter-spacing:0.05em;display:block;margin-bottom:4px">Département</label>
         <input type="text" id="edit-dept" placeholder="ex. Gironde (33)" style="width:100%;padding:8px 10px;border-radius:var(--radius-md);border:1.5px solid var(--border2);background:var(--bg2);color:var(--text);font-size:13px;outline:none">
       </div>
     </div>
@@ -2245,26 +2322,26 @@
     <!-- Dates -->
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px">
       <div>
-        <label style="font-size:11px;font-weight:600;color:var(--text2);display:block;margin-bottom:4px">📅 Date course *</label>
+        <label style="font-size:12px;font-weight:600;color:var(--text2);display:block;margin-bottom:4px">📅 Date course *</label>
         <input type="date" id="edit-date" style="width:100%;padding:8px 10px;border-radius:var(--radius-md);border:1.5px solid var(--border2);background:var(--bg2);color:var(--text);font-size:13px;outline:none">
       </div>
       <div>
-        <label style="font-size:11px;font-weight:600;color:var(--text2);display:block;margin-bottom:4px">Limite inscr.</label>
+        <label style="font-size:12px;font-weight:600;color:var(--text2);display:block;margin-bottom:4px">Limite inscr.</label>
         <input type="date" id="edit-limit" style="width:100%;padding:8px 10px;border-radius:var(--radius-md);border:1.5px solid var(--border2);background:var(--bg2);color:var(--text);font-size:13px;outline:none">
       </div>
       <div>
-        <label style="font-size:11px;font-weight:600;color:var(--text2);display:block;margin-bottom:4px">Ouverture inscr.</label>
+        <label style="font-size:12px;font-weight:600;color:var(--text2);display:block;margin-bottom:4px">Ouverture inscr.</label>
         <input type="date" id="edit-open" style="width:100%;padding:8px 10px;border-radius:var(--radius-md);border:1.5px solid var(--border2);background:var(--bg2);color:var(--text);font-size:13px;outline:none">
       </div>
     </div>
 
     <!-- Liens -->
     <div style="margin-bottom:12px">
-      <label style="font-size:11px;font-weight:600;color:var(--text2);text-transform:uppercase;letter-spacing:0.05em;display:block;margin-bottom:4px">🔗 Lien inscription</label>
+      <label style="font-size:12px;font-weight:600;color:var(--text2);text-transform:uppercase;letter-spacing:0.05em;display:block;margin-bottom:4px">🔗 Lien inscription</label>
       <input type="url" id="edit-url" placeholder="https://..." inputmode="url" style="width:100%;padding:8px 10px;border-radius:var(--radius-md);border:1.5px solid var(--border2);background:var(--bg2);color:var(--text);font-size:13px;outline:none">
     </div>
     <div style="margin-bottom:18px">
-      <label style="font-size:11px;font-weight:600;color:var(--text2);text-transform:uppercase;letter-spacing:0.05em;display:block;margin-bottom:4px">🏅 Lien résultats</label>
+      <label style="font-size:12px;font-weight:600;color:var(--text2);text-transform:uppercase;letter-spacing:0.05em;display:block;margin-bottom:4px">🏅 Lien résultats</label>
       <input type="url" id="edit-url-results" placeholder="https://..." inputmode="url" style="width:100%;padding:8px 10px;border-radius:var(--radius-md);border:1.5px solid var(--border2);background:var(--bg2);color:var(--text);font-size:13px;outline:none">
     </div>
 
@@ -2276,7 +2353,7 @@
       <button id="btn-delete-race" onclick="confirmDeleteRace()" style="width:100%;padding:9px;border-radius:var(--radius-md);border:1.5px solid rgba(220,50,50,.35);background:rgba(220,50,50,.07);color:#c0392b;font-size:12px;font-weight:700;cursor:pointer;font-family:inherit;letter-spacing:.01em">🗑 Supprimer cette course</button>
       <div id="delete-confirm-zone" style="display:none;margin-top:8px;background:rgba(220,50,50,.1);border:1.5px solid rgba(220,50,50,.4);border-radius:var(--radius-md);padding:10px 12px">
         <div style="font-size:12px;color:#c0392b;font-weight:700;margin-bottom:8px">⚠️ Supprimer définitivement cette course ?</div>
-        <div style="font-size:11px;color:var(--text2);margin-bottom:10px">Cette action supprime aussi toutes les participations associées. Elle est irréversible.</div>
+        <div style="font-size:12px;color:var(--text2);margin-bottom:10px">Cette action supprime aussi toutes les participations associées. Elle est irréversible.</div>
         <div style="display:flex;gap:8px">
           <button onclick="cancelDeleteRace()" style="flex:1;padding:8px;border-radius:var(--radius-md);border:1.5px solid var(--border2);background:var(--bg2);color:var(--text2);font-size:12px;font-weight:600;cursor:pointer;font-family:inherit">Annuler</button>
           <button id="btn-delete-confirm" onclick="deleteRace()" style="flex:1;padding:8px;border-radius:var(--radius-md);border:none;background:#c0392b;color:#fff;font-size:12px;font-weight:700;cursor:pointer;font-family:inherit">Oui, supprimer</button>
@@ -2416,6 +2493,13 @@ let _renderingRaces=false;
 
 
 
+let _recentOpen=false;
+function toggleRecent(){
+  _recentOpen=!_recentOpen;
+  const i=document.getElementById('recent-races-inner'),c=document.getElementById('recent-chev');
+  if(i)i.style.display=_recentOpen?'block':'none';
+  if(c)c.style.transform='rotate('+(_recentOpen?180:0)+'deg)';
+}
 function renderRaces(){
   if(_renderingRaces)return;
   _renderingRaces=true;
@@ -2441,7 +2525,7 @@ function renderRaces(){
     // Séparateur section "Récemment ajoutées"
     if(recentlyAdded.length>0){
       if(idx===0){
-        html+=`<div style="background:linear-gradient(135deg,#FFF3B0,#FFE066);border-radius:14px;padding:12px 12px 4px;margin-bottom:14px;border:1.5px solid #F5C800"><div style="display:flex;align-items:center;gap:7px;margin-bottom:10px"><span style="font-size:13px;font-weight:900;color:#7A4800;text-transform:uppercase;letter-spacing:.07em">🆕 Récemment ajoutées</span></div><div id="recent-races-inner">`;
+        html+=`<div style="background:#FFF6D6;border-radius:14px;padding:4px 12px;margin-bottom:14px;border:1px solid #F0D98A"><button type="button" aria-expanded="${_recentOpen}" onclick="toggleRecent()" style="display:flex;width:100%;align-items:center;justify-content:space-between;gap:7px;min-height:44px;background:none;border:none;font-family:inherit;cursor:pointer;padding:0"><span style="font-size:13px;font-weight:800;color:#6B4200;letter-spacing:.02em">🆕 Récemment ajoutées (${recentlyAdded.length})</span><span id="recent-chev" style="font-size:16px;color:#6B4200;transform:rotate(${_recentOpen?180:0}deg);transition:transform .2s">▾</span></button><div id="recent-races-inner" style="display:${_recentOpen?'block':'none'};padding-top:6px">`;
         inRecentSection=true;
       } else if(!recentSectionClosed&&(!recentIds.has(r.id)||r._inNormal)){
         html+=`</div></div><div style="display:flex;align-items:center;gap:8px;margin:14px 0 10px"><span style="font-size:12px;font-weight:800;color:var(--text3);text-transform:uppercase;letter-spacing:.06em;white-space:nowrap">📅 Toutes les courses</span><div style="flex:1;height:1px;background:var(--border)"></div></div>`;
@@ -2469,6 +2553,7 @@ function renderRaces(){
     const plat=detectPlat(r.url);
     const isSoldOut=!!(r.sold_out===true||r.sold_out==='true'||r.sold_out===1||r.sold_out==='t');
     const myS=myPart?.statut;
+    const myBenev0=myPart&&myPart.role_course==='benevole';
     const dc=d; // alias pour la lisibilité
     const isPastRace=dc&&dc<today;
 
@@ -2486,7 +2571,7 @@ function renderRaces(){
     // Barre statut
     const statusClass=myS==='confirmed'?'c':myS==='interested'?'i':'none';
     const statusTxt=myS==='confirmed'?`✓ Inscrit${myPart?.distance?' — '+myPart.distance+' km':''}`:myS==='interested'?'★ Intéressé':isPastRace?'+ Ma participation':'Participer ?';
-    const statusBtnTxt=myS==='confirmed'?'✓ Inscrit':myS==='interested'?'★ Intéressé':isPastRace?'+ Participer':'＋ Je participe';
+    const statusBtnTxt=myS==='confirmed'?(myBenev0?'🙋 Bénévole':'✓ Inscrit'):myS==='interested'?'★ Intéressé':isPastRace?'+ Participer':'＋ Je participe';
     const myConf=myS==='confirmed';
     const myInter=myS==='interested';
     const myBenev=myPart&&(myPart.role_course==='benevole'||myPart.role_course==='les_deux');
@@ -2497,11 +2582,11 @@ function renderRaces(){
     const avatarHtml=confParts.map(p=>{
       const mbr=members.find(x=>x.id===p.membre_id);
       const name=mbr?.nom||'?';
-      const style=avStyle(name,22,22,8);
+      const style=avStyle(name,28,28,12);
       return `<div class="sbc-av" style="${style}">${initials(name)}</div>`;
     }).join('');
     const moreHtml=confMore>0?`<span class="sbc-more">+${confMore}</span>`:'';
-    const noConfHtml=conf.length===0?`<span style="font-size:11px;color:rgba(255,255,255,.45);font-style:italic">Aucun inscrit</span>`:'';
+    const noConfHtml=conf.length===0?`<span style="font-size:12px;color:rgba(255,255,255,.45);font-style:italic">Aucun inscrit</span>`:'';
 
     // Urgence
     const daysToRace=dc?Math.round((dc-today)/(1000*60*60*24)):null;
@@ -2554,15 +2639,15 @@ function renderRaces(){
       if(benevRows) groupHtml+=`<div class="dist-group"><div class="dist-group-label" style="color:#7C3AED">🙋 Bénévoles</div>${benevRows}</div>`;
       inscritsList+=groupHtml;
     }
-    if(!inscritsList) inscritsList='<div style="font-size:11px;color:var(--text3);font-style:italic;padding:4px 0">Aucune participation pour l\'instant</div>';
+    if(!inscritsList) inscritsList='<div style="font-size:12px;color:var(--text3);font-style:italic;padding:4px 0">Aucune participation pour l\'instant</div>';
 
     const cardId=r._inNormal?'card-normal-'+r.id:'card-'+r.id;
     const typeColor=tc==='trail'?'#5B9BF5':tc==='ultra'?'#A78BFA':'#F97316';
     // Participants summary
     const partSummary=[
       conf.length>0?`<span class="rrow-conf">${conf.length} inscrit${conf.length>1?'s':''}</span>`:'',
-      inter.length>0?`<span class="rrow-inter">${inter.length} int.</span>`:'',
-      benev.length>0?`<span class="rrow-benev">${benev.length} bénév.</span>`:'',
+      inter.length>0?`<span class="rrow-inter">${inter.length} intéressé${inter.length>1?'s':''}</span>`:'',
+      benev.length>0?`<span class="rrow-benev">${benev.length} bénévole${benev.length>1?'s':''}</span>`:'',
     ].filter(Boolean).join('<span class="hrow-sep">·</span>');
     // My status dot
     const myDot=myConf?'<span class="rrow-mydot rrow-mydot-c" title="Inscrit"></span>':myInter?'<span class="rrow-mydot rrow-mydot-i" title="Intéressé"></span>':myBenev?'<span class="rrow-mydot rrow-mydot-b" title="Bénévole"></span>':'';
@@ -2574,7 +2659,7 @@ function renderRaces(){
     html+=`<div class="rrow race-card ${tc.toLowerCase()}${isSoldOut?' sold-out':''}" data-id="${r.id}" id="${r._inNormal?`rcard-normal-${r.id}`:`rcard-${r.id}`}">
       <div class="rrow-main" onclick="toggleCard('${cardId}')">
         <div class="rrow-date">
-          ${isNew?`<span style="font-size:9px;font-weight:900;background:linear-gradient(135deg,#FFD700,#FFA500);color:#7A4800;border-radius:6px;padding:2px 5px;text-align:center;margin-bottom:3px;display:block;line-height:1.3">⭐ NEW</span>`:''}
+          ${isNew?`<span style="font-size:12px;font-weight:900;background:linear-gradient(135deg,#FFD700,#FFA500);color:#7A4800;border-radius:6px;padding:2px 5px;text-align:center;margin-bottom:3px;display:block;line-height:1.3">⭐ NEW</span>`:''}
           <span class="rrow-dd">${dcDD}</span>
           <span class="rrow-mmyy">${dcMM}<br>${dcYY}</span>
         </div>
@@ -2595,7 +2680,7 @@ function renderRaces(){
           <div class="rrow-line3">
             <span class="rrow-people-left">
               ${myDot}
-              ${partSummary||'<span style="font-size:10px;color:var(--text3);font-style:italic">Aucun inscrit</span>'}
+              ${partSummary||'<span style="font-size:12px;color:var(--text3);font-style:italic">Aucun inscrit</span>'}
             </span>
           </div>
         </div>
@@ -2639,7 +2724,7 @@ function renderRaces(){
   const sidebar=document.getElementById('month-sidebar');
   if(sidebar){
     sidebar.style.width='44px';
-    const newBtn=recentlyAdded.length>0?`<div class="month-sb-item" id="msb-new" onclick="(function(){const el=document.getElementById('recent-races-inner');if(el){const wrap=el.closest('div[style]');if(wrap){wrap.scrollIntoView({behavior:'smooth',block:'start'});return;}}const rl=document.getElementById('race-list');if(rl)rl.scrollIntoView({behavior:'smooth',block:'start'});})()" style="background:linear-gradient(135deg,#FFD700,#FFA500);border-color:#F5C800;color:#7A4800;font-weight:900;font-size:9px;padding:5px 3px">🆕<br>NEW</div>`:'';
+    const newBtn=recentlyAdded.length>0?`<div class="month-sb-item" id="msb-new" onclick="(function(){if(!_recentOpen)toggleRecent();const el=document.getElementById('recent-races-inner');if(el){const wrap=el.closest('div[style]');if(wrap){wrap.scrollIntoView({behavior:'smooth',block:'start'});return;}}const rl=document.getElementById('race-list');if(rl)rl.scrollIntoView({behavior:'smooth',block:'start'});})()" style="background:linear-gradient(135deg,#FFD700,#FFA500);border-color:#F5C800;color:#7A4800;font-weight:900;font-size:12px;padding:5px 3px">🆕<br>NEW</div>`:'';
     sidebar.innerHTML=newBtn+monthsList.map(m=>{
       const parts=m.short.split('\n');
       const fullYear='20'+parts[1];
@@ -2743,14 +2828,14 @@ function openParticipantsModal(raceId){
       html+=`<div style="margin-bottom:14px">
         <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
           <span style="font-size:12px;font-weight:700;color:var(--text);background:var(--bg2);border-radius:99px;padding:3px 12px;border:0.5px solid var(--border)">${dk} km</span>
-          <span style="font-size:11px;color:var(--text3)">${runners.length} coureur${runners.length>1?'s':''}</span>
+          <span style="font-size:12px;color:var(--text3)">${runners.length} coureur${runners.length>1?'s':''}</span>
           <div style="flex:1;height:0.5px;background:var(--border2)"></div>
         </div>`;
 
       withChrono.forEach((p,i)=>{
         const mbr=members.find(x=>x.id===p.membre_id);
         const name=mbr?.nom||'?';
-        const medal=i<3?medals[i]:`<span style="font-size:11px;color:var(--text3);min-width:22px;text-align:center">${i+1}</span>`;
+        const medal=i<3?medals[i]:`<span style="font-size:12px;color:var(--text3);min-width:22px;text-align:center">${i+1}</span>`;
         html+=`<div class="part-row">
           <span style="font-size:15px;min-width:24px;text-align:center;flex-shrink:0">${medal}</span>
           <div class="av-md" style="${avStyle(name)}">${initials(name)}</div>
@@ -2766,7 +2851,7 @@ function openParticipantsModal(raceId){
           <span style="font-size:13px;min-width:24px;text-align:center;flex-shrink:0;color:var(--text3)">—</span>
           <div class="av-md" style="${avStyle(name)}">${initials(name)}</div>
           <div style="flex:1"><div class="part-row-name">${name}</div></div>
-          <span style="font-size:11px;color:var(--text3);font-style:italic">pas de chrono</span>
+          <span style="font-size:12px;color:var(--text3);font-style:italic">pas de chrono</span>
         </div>`;
       });
 
@@ -2776,7 +2861,7 @@ function openParticipantsModal(raceId){
     // Inscrits sans distance
     if(noDist.length>0){
       html+=`<div style="margin-bottom:14px;padding:10px 12px;background:var(--bg2);border-radius:var(--radius-md);border:0.5px solid var(--border)">
-        <div style="font-size:10px;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px">Inscrits sans distance renseignée</div>`;
+        <div style="font-size:12px;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px">Inscrits sans distance renseignée</div>`;
       noDist.forEach(p=>{
         const mbr=members.find(x=>x.id===p.membre_id);
         const name=mbr?.nom||'?';
@@ -2792,7 +2877,7 @@ function openParticipantsModal(raceId){
 
     // Intéressés (section réduite pour historique)
     if(inter.length>0){
-      html+=`<div style="font-size:11px;color:var(--text3);margin-bottom:6px;margin-top:4px">★ Intéressés (${inter.length}) : ${inter.map(p=>members.find(x=>x.id===p.membre_id)?.nom||'?').join(', ')}</div>`;
+      html+=`<div style="font-size:12px;color:var(--text3);margin-bottom:6px;margin-top:4px">★ Intéressés (${inter.length}) : ${inter.map(p=>members.find(x=>x.id===p.membre_id)?.nom||'?').join(', ')}</div>`;
     }
 
     // Bouton "J'ai participé" si l'utilisateur n'est pas encore enregistré
@@ -2855,12 +2940,13 @@ function formatChronoInput(inp){
 async function saveChrono(){
   const val=document.getElementById('mp-chrono-input').value.trim();
   if(!val){showToast('Saisis un chrono (ex. 01:45:32)');return;}
+  let val2=val; if(/^\d{2}:\d{2}$/.test(val2)) val2='00:'+val2;
   const re=/^\d{2}:\d{2}:\d{2}$/;
-  if(!re.test(val)){showToast('Format invalide — utilise HH:MM:SS');return;}
+  if(!re.test(val2)){showToast('Format invalide — exemple : 01:45:32');return;}
   setSyncing('syncing');
   const existing=participations.find(p=>p.membre_id===currentUserId&&p.course_id===currentParticipantsRaceId);
   if(!existing){showToast('Tu dois être inscrit pour enregistrer un chrono');setSyncing('ok');return;}
-  const{error}=await db.from('participations').update({chrono:val}).eq('id',existing.id);
+  const{error}=await db.from('participations').update({chrono:val2}).eq('id',existing.id);
   if(error){setSyncing('error');showToast('⚠️ Erreur');return;}
   setSyncing('ok');showToast('Chrono enregistré ✓');
   await loadAll();
@@ -2946,7 +3032,7 @@ function renderHistory(){
         </div>`;
       });
     });
-    if(!chronoHtml) chronoHtml='<div style="font-size:11px;color:var(--text3);font-style:italic;padding:8px 0">Aucun participant enregistré</div>';
+    if(!chronoHtml) chronoHtml='<div style="font-size:12px;color:var(--text3);font-style:italic;padding:8px 0">Aucun participant enregistré</div>';
 
     const cardId='hcard-'+r.id;
     const typeColor=tc==='trail'?'#5B9BF5':tc==='ultra'?'#A78BFA':'#F97316';
@@ -3079,7 +3165,7 @@ function renderMembers(){
       +'<div class="drawer-header">'
         +'<div class="av-md" style="'+avStyle(m.nom)+'">'+initials(m.nom)+'</div>'
         +'<div><div style="font-size:14px;font-weight:500;color:var(--text)">'+m.nom+'</div>'
-        +'<div style="font-size:11px;color:var(--text3);margin-top:1px">'+(m.role||'Coureur')+' · '+mParts.length+' participation'+(mParts.length>1?'s':'')+'</div></div>'
+        +'<div style="font-size:12px;color:var(--text3);margin-top:1px">'+(m.role||'Coureur')+' · '+mParts.length+' participation'+(mParts.length>1?'s':'')+'</div></div>'
         +'<div style="margin-left:auto;display:flex;gap:6px;align-items:center">'
           +'<button class="delete-btn" onclick="event.stopPropagation();deleteMember(\''+m.id+'\')">🗑 Retirer</button>'
           +'<button class="drawer-close" onclick="toggleDrawer(\''+m.id+'\')">✕</button>'
@@ -3104,7 +3190,7 @@ function renderMembers(){
     if(confCount>0) badges+=`<span class="mcb-badge mcb-c">${confCount} ✓</span>`;
     if(interCount>0) badges+=`<span class="mcb-badge mcb-i">${interCount} ★</span>`;
     if(chronoCount>0) badges+=`<span class="mcb-badge mcb-t">${chronoCount} ⏱</span>`;
-    if(!badges) badges='<span style="font-size:11px;color:var(--text3)">—</span>';
+    if(!badges) badges='<span style="font-size:12px;color:var(--text3)">—</span>';
     const barColor=confCount>0?'linear-gradient(90deg,#185FA5,#3B6D11,#EF9F27)':'var(--border)';
     const drawerHtml=buildDrawer(m);
     return '<div class="member-card'+(isMe?' me':'')+'" onclick="toggleDrawer(\''+m.id+'\')">'+
@@ -3163,6 +3249,16 @@ function renderMembers(){
   document.getElementById('runner-list').innerHTML=html;
 }
 
+function filterMemberList(q){
+  q=(q||'').trim().toLowerCase();
+  const list=document.getElementById('runner-list');if(!list)return;
+  list.querySelectorAll('.member-card').forEach(c=>{
+    const nm=(c.querySelector('.mcb-name')?.textContent||'').toLowerCase();
+    const w=c.parentElement&&c.parentElement!==list?c.parentElement:c;
+    w.style.display=(!q||nm.includes(q))?'':'none';
+  });
+  list.querySelectorAll('.alpha-sep-s3').forEach(s=>{s.style.display=q?'none':'';});
+}
 function scrollToLetter(letter){
   const el=document.getElementById('alpha-'+letter);
   if(!el)return;
@@ -3240,10 +3336,10 @@ function renderMemberListPreview(filterLetter, filterPrenom){
         <div class="av-md" style="${avStyle(m.nom,28,28,10)}">${initials(m.nom)}</div>
         <span style="font-size:13px;color:var(--text);flex:1">${m.nom}</span>
         ${isMe
-          ? `<span style="font-size:10px;font-weight:700;color:var(--green-text,#1A9E75);background:rgba(26,158,117,.1);padding:3px 8px;border-radius:99px">✓ C'est vous</span>`
+          ? `<span style="font-size:12px;font-weight:700;color:var(--green-text,#1A9E75);background:rgba(26,158,117,.1);padding:3px 8px;border-radius:99px">✓ C'est vous</span>`
           : showCestMoi
-            ? `<button onclick="selectMeFromList('${m.id}')" style="font-size:10px;font-weight:700;padding:4px 10px;border-radius:99px;border:1.5px solid var(--border2);background:var(--bg2);color:var(--text2);cursor:pointer;white-space:nowrap;font-family:inherit">👋 C'est moi</button>`
-            : `<span style="font-size:11px;color:var(--text3)">${m.role||'Coureur'}</span>`
+            ? `<button onclick="selectMeFromList('${m.id}')" style="font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;border:1.5px solid var(--border2);background:var(--bg2);color:var(--text2);cursor:pointer;white-space:nowrap;font-family:inherit">👋 C'est moi</button>`
+            : `<span style="font-size:12px;color:var(--text3)">${m.role||'Coureur'}</span>`
         }
       </div>`;
     });
@@ -3280,13 +3376,13 @@ function scrollToLetterAdd(letter){
 function updateHeader(){
   const name=currentName();
   const el=document.getElementById('hdr-av');
-  el.style.cssText=avStyle(name,22,22,9)+'border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600;flex-shrink:0;';
+  el.style.cssText=avStyle(name,30,30,12)+'border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600;flex-shrink:0;';
   el.textContent=initials(name);
   document.getElementById('hdr-name').textContent=name.split(' ')[0];
   const me=members.find(m=>m.id===currentUserId);
   const isAdmin=me&&(me.role==='Bureau'||me.role==='Admin');
   const btnNM=document.getElementById('btn-new-member');
-  if(btnNM)btnNM.style.display=isAdmin?'inline-flex':'none';
+  if(btnNM)btnNM.style.display=isAdmin?'flex':'none';
 }
 
 function goToNewMember(){
@@ -3421,8 +3517,8 @@ function renderEvts(){
           <div class="evt-status-bar">
             <div class="evt-stat"><span class="evt-stat-val">${partCount}</span> ${evt.type==='benevole'?`bénévole${partCount>1?'s':''}`:`participant${partCount>1?'s':''}`}</div>
             ${comments.length?`<div class="evt-stat"><span class="evt-stat-val">${comments.length}</span> 💬</div>`:''}
-            ${amIBenevole?'<span style="font-size:11px;color:rgba(255,255,255,.9);font-weight:700">🙌 Je suis bénévole</span>':joined?'<span style="font-size:11px;color:rgba(255,255,255,.9);font-weight:700">✓ Je participe</span>':''}
-            ${window._evtIsAdmin?`<div style="display:flex;gap:6px;margin-left:auto"><button onclick="event.stopPropagation();openEditEvtModal('${evt.id}')" style="font-size:11px;padding:3px 10px;border-radius:99px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.15);color:#fff;cursor:pointer;font-weight:600">✏️ Modifier</button><button onclick="event.stopPropagation();deleteEvt('${evt.id}')" style="font-size:11px;padding:3px 10px;border-radius:99px;border:1px solid rgba(255,255,255,.4);background:rgba(255,0,0,.25);color:#fff;cursor:pointer;font-weight:600">🗑</button></div>`:''}
+            ${amIBenevole?'<span style="font-size:12px;color:rgba(255,255,255,.9);font-weight:700">🙌 Je suis bénévole</span>':joined?'<span style="font-size:12px;color:rgba(255,255,255,.9);font-weight:700">✓ Je participe</span>':''}
+            ${window._evtIsAdmin?`<div style="display:flex;gap:6px;margin-left:auto"><button onclick="event.stopPropagation();openEditEvtModal('${evt.id}')" style="font-size:12px;padding:3px 10px;border-radius:99px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.15);color:#fff;cursor:pointer;font-weight:600">✏️ Modifier</button><button onclick="event.stopPropagation();deleteEvt('${evt.id}')" style="font-size:12px;padding:3px 10px;border-radius:99px;border:1px solid rgba(255,255,255,.4);background:rgba(255,0,0,.25);color:#fff;cursor:pointer;font-weight:600">🗑</button></div>`:''}
           </div>
         </div>
         <div class="evt-body" id="evtbody-${evt.id}">
@@ -3433,7 +3529,7 @@ function renderEvts(){
     // Passés
     if(past.length && upcoming.length){
       if(showPastEvts){
-        html+=`<div style="font-size:11px;font-weight:600;color:var(--text3);margin:12px 0 6px;display:flex;align-items:center;gap:6px"><span style="flex:1;height:1px;background:var(--border)"></span>📁 Passés (${past.length})<span style="flex:1;height:1px;background:var(--border)"></span></div>`;
+        html+=`<div style="font-size:12px;font-weight:600;color:var(--text3);margin:12px 0 6px;display:flex;align-items:center;gap:6px"><span style="flex:1;height:1px;background:var(--border)"></span>📁 Passés (${past.length})<span style="flex:1;height:1px;background:var(--border)"></span></div>`;
         past.forEach(evt=>{
           const d=new Date(evt.date);
           const partCount=evt.type==='benevole'?0:(evt.participants||[]).length;
@@ -3512,8 +3608,8 @@ function renderEvtDetail(id, upcoming, EVT_COLORS, EVT_EMOJI, MOIS, JOURS){
         📅 S'inscrire comme bénévole
       </button>`}
       ${window._evtIsAdmin?`<div style="display:flex;gap:6px;margin-top:8px">
-        <button onclick="openEditEvtModal('${evt.id}')" style="flex:1;font-size:11px;padding:6px;border-radius:8px;border:1px solid var(--border2);background:var(--bg2);color:var(--text2);cursor:pointer;font-weight:600">✏️ Modifier</button>
-        <button onclick="deleteEvt('${evt.id}')" style="font-size:11px;padding:6px 10px;border-radius:8px;border:1px solid rgba(220,50,50,.3);background:rgba(220,50,50,.08);color:#c03030;cursor:pointer;font-weight:600">🗑</button>
+        <button onclick="openEditEvtModal('${evt.id}')" style="flex:1;font-size:12px;padding:6px;border-radius:8px;border:1px solid var(--border2);background:var(--bg2);color:var(--text2);cursor:pointer;font-weight:600">✏️ Modifier</button>
+        <button onclick="deleteEvt('${evt.id}')" style="font-size:12px;padding:6px 10px;border-radius:8px;border:1px solid rgba(220,50,50,.3);background:rgba(220,50,50,.08);color:#c03030;cursor:pointer;font-weight:600">🗑</button>
       </div>`:''}
       <!-- Corps dépliable commentaires -->
       <div class="evt-comment-box">
@@ -3535,7 +3631,7 @@ function renderEvtPast(past, wrap, EVT_COLORS, MOIS_SHORT, show){
   if(!wrap)return;
   if(!past.length){wrap.innerHTML='';return;}
   if(show){
-    let h=`<div style="font-size:10px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;margin:4px 0 6px;display:flex;align-items:center;gap:6px"><span style="flex:1;height:1px;background:var(--border)"></span>📁 Passés (${past.length})<span style="flex:1;height:1px;background:var(--border)"></span></div>`;
+    let h=`<div style="font-size:12px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;margin:4px 0 6px;display:flex;align-items:center;gap:6px"><span style="flex:1;height:1px;background:var(--border)"></span>📁 Passés (${past.length})<span style="flex:1;height:1px;background:var(--border)"></span></div>`;
     past.forEach(evt=>{
       const d=new Date(evt.date);
       const partCount=evt.type==='benevole'?0:(evt.participants||[]).length;
@@ -3558,11 +3654,11 @@ function buildEvtBody(evt){
   let html='<div class="evt-participants">';
   if(evt.type==='benevole'){
     const bList=linkedRace?participations.filter(p=>p.course_id===linkedRace.id&&(p.role_course==='benevole'||p.role_course==='les_deux')):[];
-    const bListHtml=bList.length?bList.map(p=>{const m=members.find(x=>x.id===p.membre_id);const n=m?.nom||'?';return `<div class="evt-part-chip"><div class="av-md" style="${avStyle(n,22,22,9)};border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:9px">${initials(n)}</div>${n.split(' ')[0]||n}</div>`;}).join(''):'<span style="font-size:12px;color:var(--text3);font-style:italic">Aucun bénévole inscrit</span>';
+    const bListHtml=bList.length?bList.map(p=>{const m=members.find(x=>x.id===p.membre_id);const n=m?.nom||'?';return `<div class="evt-part-chip"><div class="av-md" style="${avStyle(n,22,22,9)};border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px">${initials(n)}</div>${n.split(' ')[0]||n}</div>`;}).join(''):'<span style="font-size:12px;color:var(--text3);font-style:italic">Aucun bénévole inscrit</span>';
     if(bList.length) html+=`<div style="margin-bottom:12px"><div class="evt-part-title">🙌 Bénévoles (${bList.length})</div><div class="evt-part-list">${bListHtml}</div></div>`;
     html+=`<div style="background:#F0F6FF;border:1.5px dashed #B0CFF5;border-radius:12px;padding:14px;text-align:center;margin-bottom:12px"><div style="font-size:14px;font-weight:700;color:var(--text);margin-bottom:6px">🙌 Tu veux être bénévole ?</div><div style="font-size:12px;color:var(--text2);margin-bottom:12px;line-height:1.5">Inscription depuis l'onglet <strong>Courses</strong>, rôle <strong>Bénévole</strong>.</div><button onclick="goToCourse('${linkedRace?.id||''}')" style="width:100%;padding:11px;border-radius:var(--radius-md);border:none;background:#1A5FBF;color:#fff;font-size:13px;font-weight:700;cursor:pointer">📅 ${linkedRace?`Voir "${linkedRace.nom}"`:'Aller sur Courses'}</button></div>`;
   } else {
-    html+=`<div class="evt-part-title">👥 Participants (${partCount})</div><div class="evt-part-list" id="evtparts-${evt.id}">${(evt.participants||[]).map(uid=>{const m=members.find(x=>x.id===uid);const n=m?.nom||uid;return `<div class="evt-part-chip"><div class="av-md" style="${avStyle(n,22,22,9)};border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:9px">${initials(n)}</div>${n.split('.')[0]||n}</div>`;}).join('')}${!partCount?'<span style="font-size:12px;color:var(--text3);font-style:italic">Aucun participant</span>':''}</div><div class="evt-actions"><button class="evt-join-btn ${joined?'joined':''}" id="evtjoin-${evt.id}" onclick="toggleJoinEvt('${evt.id}')">${joined?'✓ Je participe':'✋ Je participe'}</button></div>`;
+    html+=`<div class="evt-part-title">👥 Participants (${partCount})</div><div class="evt-part-list" id="evtparts-${evt.id}">${(evt.participants||[]).map(uid=>{const m=members.find(x=>x.id===uid);const n=m?.nom||uid;return `<div class="evt-part-chip"><div class="av-md" style="${avStyle(n,22,22,9)};border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px">${initials(n)}</div>${n.split('.')[0]||n}</div>`;}).join('')}${!partCount?'<span style="font-size:12px;color:var(--text3);font-style:italic">Aucun participant</span>':''}</div><div class="evt-actions"><button class="evt-join-btn ${joined?'joined':''}" id="evtjoin-${evt.id}" onclick="toggleJoinEvt('${evt.id}')">${joined?'✓ Je participe':'✋ Je participe'}</button></div>`;
   }
   html+=`</div><div class="evt-comment-box"><div class="evt-comment-title">💬 Commentaires</div><div id="evtcomments-${evt.id}">${comments.length?comments.map(c=>`<div class="evt-comment-item"><div style="flex:1"><div style="display:flex;align-items:center;gap:6px;margin-bottom:2px"><span class="evt-comment-author">${c.author}</span><span class="evt-comment-date">${c.date}</span></div><div class="evt-comment-text">${c.text}</div></div></div>`).join(''):'<div style="font-size:12px;color:var(--text3);font-style:italic;padding:4px 0">Aucun commentaire</div>'}</div><div class="evt-comment-input-row"><input class="evt-comment-input" id="evtci-${evt.id}" type="text" placeholder="Laisser un message…" onkeydown="if(event.key===\'Enter\')postEvtComment(\'${evt.id}\')"><button class="evt-comment-send" onclick="postEvtComment(\'${evt.id}\')">↑</button></div></div>`;
   return html;
@@ -3889,11 +3985,10 @@ function _openParticipationModal(raceId){
   modalRole=myPart?.role_course||'coureur';
   document.getElementById('modal-race-name').textContent=r.nom;
   document.getElementById('modal-race-sub').textContent=`${r.type} · ${dateStr(r.date_course)}`;
-  document.getElementById('btn-i').className='choice-btn'+(modalStatus==='interested'?' sel-i':'');
-  document.getElementById('btn-c').className='choice-btn'+(modalStatus==='confirmed'?' sel-c':'');
   // Init section rôle
   const roleSection=document.getElementById('modal-role-section');
   roleSection.style.display=modalStatus==='confirmed'?'block':'none';
+  paintStatusBtns();
   document.querySelectorAll('#role-btn-group button').forEach(b=>{
     b.className='role-choice-btn'+(b.dataset.role===modalRole?' sel':'');
   });
@@ -3930,16 +4025,23 @@ function selectDist(d){
   });
 }
 
+function paintStatusBtns(){
+  const conf=modalStatus==='confirmed',ben=conf&&modalRole==='benevole';
+  document.getElementById('btn-i').className='choice-btn'+(modalStatus==='interested'?' sel-i':'');
+  document.getElementById('btn-c').className='choice-btn'+(conf&&!ben?' sel-c':'');
+  document.getElementById('btn-b').className='choice-btn'+(ben?' sel-b':'');
+  [['btn-i',modalStatus==='interested'],['btn-c',conf&&!ben],['btn-b',ben]].forEach(([id,on])=>document.getElementById(id).setAttribute('aria-pressed',on?'true':'false'));
+}
 function selectStatus(s){
-  modalStatus=s;
-  document.getElementById('btn-i').className='choice-btn'+(s==='interested'?' sel-i':'');
-  document.getElementById('btn-c').className='choice-btn'+(s==='confirmed'?' sel-c':'');
-  // Afficher section rôle uniquement si Inscrit
-  document.getElementById('modal-role-section').style.display=s==='confirmed'?'block':'none';
+  if(s==='benevole'){modalStatus='confirmed';modalRole='benevole';}
+  else{modalStatus=s;if(s==='confirmed'&&modalRole==='benevole')modalRole='coureur';}
+  paintStatusBtns();
+  document.getElementById('modal-role-section').style.display=modalStatus==='confirmed'?'block':'none';
+  document.querySelectorAll('#role-btn-group button').forEach(b=>{b.className='role-choice-btn'+(b.dataset.role===modalRole?' sel':'');});
 }
 
 function selectRole(r){
-  modalRole=r;
+  modalRole=r;paintStatusBtns();
   document.querySelectorAll('#role-btn-group button').forEach(b=>{
     b.className='role-choice-btn'+(b.dataset.role===r?' sel':'');
   });
@@ -4450,8 +4552,45 @@ h2{font-size:12pt;font-weight:800;color:#1a1a18;margin:24px 0 12px;display:flex;
 
 
 // ── PWA ─────────────────────────────────────────────────────────────────────
-function dismissInstall(){document.getElementById('install-banner').classList.remove('show');localStorage.setItem('cr_install_dismissed','1');}
-window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();if(!localStorage.getItem('cr_install_dismissed'))document.getElementById('install-banner').classList.add('show');});
+let _deferredInstall=null;
+function dismissInstall(){const b=document.getElementById('install-banner');if(b)b.classList.remove('show');try{localStorage.setItem('cr_install_dismissed','1')}catch(e){}}
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();_deferredInstall=e;});
+window.addEventListener('appinstalled',()=>{_deferredInstall=null;const b=document.getElementById('menu-install');if(b)b.style.display='none';});
+async function installApp(){
+  closeHdrMenu();
+  if(_deferredInstall){_deferredInstall.prompt();try{await _deferredInstall.userChoice}catch(e){}_deferredInstall=null;return;}
+  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  showToast(ios?'Sur iPhone : bouton Partager, puis « Sur l’écran d’accueil »':'Menu du navigateur (⋮), puis « Installer l’application »');
+}
+function toggleHdrMenu(e){
+  if(e)e.stopPropagation();
+  const m=document.getElementById('hdr-menu'),bg=document.getElementById('hdr-menu-bg'),b=document.getElementById('menu-btn');
+  const open=!m.classList.contains('open');
+  m.classList.toggle('open',open);bg.classList.toggle('open',open);b.setAttribute('aria-expanded',open?'true':'false');
+  if(open){try{closeDropdown()}catch(_){}}
+}
+function closeHdrMenu(){
+  const m=document.getElementById('hdr-menu');if(!m)return;
+  m.classList.remove('open');document.getElementById('hdr-menu-bg').classList.remove('open');
+  document.getElementById('menu-btn').setAttribute('aria-expanded','false');
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeHdrMenu();});
+function setDecor(on){
+  try{localStorage.setItem('fat_decor',on?'on':'off')}catch(e){}
+  location.reload();
+}
+(function(){
+  let off=false;try{off=localStorage.getItem('fat_decor')==='off'}catch(e){}
+  const t=document.getElementById('decor-toggle');if(t)t.checked=!off;
+  const row=document.getElementById('decor-row');
+  const n=new Date(),m=n.getMonth(),d=n.getDate();
+  const season=(m===10&&d<=16)||(m===11)||(m===0&&d<=5)||(m===9&&d>=25);
+  if(row&&!season)row.style.display='none';
+  document.querySelectorAll('.modal-overlay').forEach(el=>{el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');});
+  const chip=document.getElementById('user-chip');
+  if(chip)chip.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();chip.click();}});
+  document.querySelectorAll('.nav-item').forEach(b=>b.setAttribute('aria-label',(b.textContent||'').trim()));
+})();
 document.querySelectorAll('.modal-overlay').forEach(el=>el.addEventListener('click',e=>{if(e.target===el)el.classList.remove('open');}));
 
 // Boutons rôle — event listeners directs (plus fiable que onclick inline)
@@ -4527,7 +4666,24 @@ function removeEditDist(d){
   renderEditDistTags();
 }
 
-async function saveEditRace(){
+function _esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function saveEditRace(){
+  const r=races.find(x=>x.id===editRaceId);
+  if(!r){return _doSaveEditRace();}
+  const g=id=>document.getElementById(id).value.trim();
+  const dnew=JSON.stringify([...editDists]),dold=JSON.stringify(parseDists(r.distances||r.distance));
+  const rows=[['Nom',r.nom||'',g('edit-nom')],['Type',r.type||'',g('edit-type')],['Distances (km)',parseDists(r.distances||r.distance).join(' / '),editDists.join(' / ')],
+    ['Date',r.date_course||'',g('edit-date')],['Limite inscr.',r.date_limite||'',g('edit-limit')],['Ouverture inscr.',r.date_ouverture||'',g('edit-open')],
+    ['Lien inscription',r.url||'',g('edit-url')],['Lien résultats',r.url_results||'',g('edit-url-results')],['Ville',r.ville||'',g('edit-ville')],['Département',r.departement||'',g('edit-dept')]]
+    .filter(x=>x[1]!==x[2]);
+  if(!rows.length&&dnew===dold){showToast('Aucune modification');return;}
+  const n=participations.filter(p=>p.course_id===editRaceId).length;
+  document.getElementById('confirm-edit-body').innerHTML=rows.map(x=>`<div class="ce-row"><div class="ce-lbl">${_esc(x[0])}</div><div class="ce-old">${_esc(x[1])||'—'}</div><div class="ce-new">${_esc(x[2])||'—'}</div></div>`).join('');
+  document.getElementById('confirm-edit-count').textContent=n>0?`${n} personne${n>1?'s':''} inscrite${n>1?'s':''} ou intéressée${n>1?'s':''} verront ce changement.`:'Personne n’est encore inscrit à cette course.';
+  document.getElementById('modal-confirm-edit').classList.add('open');
+}
+async function confirmEditRace(){closeModal('modal-confirm-edit');await _doSaveEditRace();}
+async function _doSaveEditRace(){
   const btn=document.getElementById('btn-save-edit-race');
   btn.disabled=true;
   setSyncing('syncing');
@@ -4591,6 +4747,15 @@ async function deleteRace(){
 // );
 
 loadAll().then(()=>switchTab('evenements'));
+</script>
+<script>
+/* Décors de saison : désactivables depuis le menu */
+(function(){
+  var off=false;try{off=localStorage.getItem('fat_decor')==='off'}catch(e){}
+  if(!off)return;
+  ['halloween-mode','movember-mode','noel-mode','newyear-mode'].forEach(function(c){document.body.classList.remove(c)});
+  document.body.classList.add('no-decor');
+})();
 </script>
 </body>
 </html>
