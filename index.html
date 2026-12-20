@@ -1138,6 +1138,11 @@ input,select,textarea{font-size:16px!important}
 .sc-step{display:flex;gap:12px;align-items:flex-start;padding:10px 0;font-size:15px;line-height:1.4}
 .sc-n{flex:0 0 28px;height:28px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
 .rrow-dists{font-size:14px!important;font-weight:700!important;color:var(--text)!important}
+.so-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#fff;background:#B3261E;border-radius:6px;padding:2px 7px;margin-right:4px;vertical-align:1px}
+.new-creator{line-height:1.6}
+.qs-btn svg{flex-shrink:0}
+.rrow-name{white-space:normal!important;display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-overflow:clip!important}
+@media (max-width:380px){.qs-btn{font-size:12px;gap:3px}.qs-btn svg{width:16px;height:16px}}
 </style>
 </head>
 <body>
@@ -2693,7 +2698,7 @@ function renderRaces(){
           <div class="rrow-line1">
             <span class="rrow-name">${r.nom}</span>
           </div>
-          ${(()=>{const dt=dists.length>0?` · <span class="rrow-dists">${dists.join(' / ')} km</span>`:'';return isNew&&creatorName?`<div class="new-creator">${creatorName} · <span style="color:${typeColor};font-weight:700">${r.type}</span>${dt}</div>`:`<div class="new-creator" style="font-style:normal"><span style="color:${typeColor};font-weight:700">${r.type}</span>${dt}</div>`;})()}
+          ${(()=>{const dt=dists.length>0?` · <span class="rrow-dists">${dists.join(' / ')} km</span>`:'';const so=isSoldOut?'<span class="so-pill">Complet</span> ':'';return isNew&&creatorName?`<div class="new-creator">${so}${creatorName} · <span style="color:${typeColor};font-weight:700">${r.type}</span>${dt}</div>`:`<div class="new-creator" style="font-style:normal">${so}<span style="color:${typeColor};font-weight:700">${r.type}</span>${dt}</div>`;})()}
           <div class="rrow-line2">
             <span class="rrow-meta-left">
               ${urgencyPill?'<span class="hrow-sep" style="color:transparent">·</span>'+urgencyPill:''}
@@ -2716,7 +2721,6 @@ function renderRaces(){
             <button type="button" class="qs-btn qs-i${myInter?' on':''}" aria-pressed="${myInter?'true':'false'}" onclick="event.stopPropagation();quickStatus('${r.id}','interesse')"><svg viewBox="0 0 24 24" width="18" height="18" fill="${myInter?'currentColor':'none'}" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.8z"/></svg>Intéressé</button>
             <button type="button" class="qs-btn qs-b${myBenevAny?' on':''}" aria-pressed="${myBenevAny?'true':'false'}" onclick="event.stopPropagation();quickStatus('${r.id}','benevole')"><svg viewBox="0 0 24 24" width="18" height="18" fill="${myBenevAny?'currentColor':'none'}" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Bénévole</button>
           </div>
-      ${isSoldOut?'<div class="sold-out-stamp"></div>':''}
       <div class="card-expand rrow-expand" id="${cardId}" style="display:none">
         <div class="card-mid">
           <div class="mid-row">
